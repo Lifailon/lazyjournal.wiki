@@ -12,12 +12,12 @@ To combine test results from different systems [gosovmerge](https://github.com/w
 
 # 🧪 Unit test coverage
 ![](https://raw.githubusercontent.com/wiki/Lifailon/lazyjournal/coverage.svg)
-- 🐧 **Linux**: 59.8%
+- 🐧 **Linux**: 71.8%
 - 🐳 **Docker**: 6.4%
-- 🍏 **macOS**: 20.4%
-- 💻 **Windows**: 39.4%
+- 🍏 **macOS**: 41.3%
+- 💻 **Windows**: 52.6%
 
-**Total**: 63.0%
+**Total**: 75.5%
 # 📚 Functions coverage
 A summary table showing test coverage for functions
 
@@ -74,12 +74,12 @@ A summary table showing test coverage for functions
 |main.go|1407|Wait|80.0%|
 |main.go|1419|logResult|100.0%|
 |main.go|1447|trimCommandOutput|100.0%|
-|main.go|1460|runGoCui|0.0%|
+|main.go|1460|runGoCui|87.1%|
 |main.go|2249|main|0.0%|
 |main.go|2254|layout|88.5%|
 |main.go|2425|removeANSI|100.0%|
 |main.go|2430|parseDateFromName|88.9%|
-|main.go|2442|loadServices|66.4%|
+|main.go|2442|loadServices|70.5%|
 |main.go|2852|loadWinEvents|90.6%|
 |main.go|2892|updateServicesList|92.3%|
 |main.go|2909|nextService|87.0%|
@@ -116,7 +116,7 @@ A summary table showing test coverage for functions
 |main.go|4071|selectFile|90.9%|
 |main.go|4089|loadFileLogs|38.1%|
 |main.go|4538|loadWinFileLog|0.0%|
-|main.go|4629|loadDockerContainer|79.3%|
+|main.go|4629|loadDockerContainer|79.9%|
 |main.go|4942|updateDockerContainerList|85.7%|
 |main.go|4954|nextDockerContainer|68.8%|
 |main.go|4979|prevDockerContainer|68.8%|
@@ -228,7 +228,7 @@ A list of tests and their execution results, generated using [tparse](https://gi
 
 ## 📦 Package **`github.com/Lifailon/lazyjournal`**
 
-Tests: ✓ 444 passed | 7 skipped | 0 failed
+Tests: ✓ 445 passed | 6 skipped | 0 failed
 
 <details>
 
@@ -236,32 +236,33 @@ Tests: ✓ 444 passed | 7 skipped | 0 failed
 
 | Status  | Elapsed |                                              Test                                               |
 |---------|---------|-------------------------------------------------------------------------------------------------|
-| 🟢 PASS | 208.60  | TestMockInterface                                                                               |
-| 🟢 PASS |  5.52   | TestFlags                                                                                       |
-| 🟢 PASS |  3.35   | TestLinuxJournal                                                                                |
-| 🟢 PASS |  1.79   | TestLinuxJournal/System_units                                                                   |
-| 🟢 PASS |  1.28   | TestUnixFiles                                                                                   |
-| 🟢 PASS |  1.13   | TestLinuxJournal/User_units                                                                     |
-| 🟢 PASS |  0.56   | TestUnixFiles/Process_descriptor_logs                                                           |
-| 🟢 PASS |  0.54   | TestUnixFiles/Optional_package_logs                                                             |
-| 🟢 PASS |  0.40   | TestLinuxJournal/System_journals                                                                |
-| 🟢 PASS |  0.17   | TestUnixFiles/System_var_logs                                                                   |
+| 🟢 PASS | 208.50  | TestMockInterface                                                                               |
+| 🟢 PASS |  4.50   | TestFlags                                                                                       |
+| 🟢 PASS |  3.00   | TestMainInterface                                                                               |
+| 🟢 PASS |  1.69   | TestLinuxJournal                                                                                |
+| 🟢 PASS |  1.40   | TestUnixFiles                                                                                   |
+| 🟢 PASS |  0.91   | TestLinuxJournal/System_units                                                                   |
+| 🟢 PASS |  0.74   | TestUnixFiles/Optional_package_logs                                                             |
+| 🟢 PASS |  0.58   | TestUnixFiles/Process_descriptor_logs                                                           |
+| 🟢 PASS |  0.55   | TestLinuxJournal/User_units                                                                     |
+| 🟢 PASS |  0.22   | TestLinuxJournal/System_journals                                                                |
 | 🟢 PASS |  0.11   | TestScheduleFilterDebounce                                                                      |
-| 🟢 PASS |  0.07   | TestDockerContainer                                                                             |
-| 🟢 PASS |  0.07   | TestDockerContainer/Docker                                                                      |
-| 🟢 PASS |  0.03   | TestLinuxJournal/Kernel_boot                                                                    |
-| 🟢 PASS |  0.02   | TestProcessCommandLineOutputError                                                               |
-| 🟢 PASS |  0.02   | TestReadLastLines                                                                               |
+| 🟢 PASS |  0.08   | TestUnixFiles/System_var_logs                                                                   |
+| 🟢 PASS |  0.05   | TestDockerContainer                                                                             |
+| 🟢 PASS |  0.05   | TestDockerContainer/Docker                                                                      |
+| 🟢 PASS |  0.02   | TestLinuxJournal/Kernel_boot                                                                    |
 | 🟢 PASS |  0.02   | TestRenderStatus                                                                                |
-| 🟢 PASS |  0.01   | TestAppCommandLogging                                                                           |
-| 🟢 PASS |  0.01   | TestLinuxJournal/Audit                                                                          |
-| 🟢 PASS |  0.01   | TestWordColor                                                                                   |
-| 🟢 PASS |  0.01   | TestFilter                                                                                      |
+| 🟢 PASS |  0.01   | TestProcessCommandLineOutputError                                                               |
 | 🟢 PASS |  0.01   | TestTimestampFilterEditor                                                                       |
-| 🟢 PASS |  0.01   | TestColor                                                                                       |
+| 🟢 PASS |  0.01   | TestReadLastLines                                                                               |
 | 🟢 PASS |  0.01   | TestSSHManagerNavigation                                                                        |
-| 🟢 PASS |  0.00   | TestWordColor/ALERT_status                                                                      |
-| 🟢 PASS |  0.00   | TestAppCommandLogging/logging_disabled                                                          |
+| 🟢 PASS |  0.00   | TestWordColor/CRIT_status                                                                       |
+| 🟢 PASS |  0.00   | TestShellQuote/semicolon                                                                        |
+| 🟢 PASS |  0.00   | TestCommandRegexFilter                                                                          |
+| 🟢 PASS |  0.00   | TestCommandExactFilter                                                                          |
+| 🟢 PASS |  0.00   | TestWordColor/reconnect                                                                         |
+| 🟢 PASS |  0.00   | TestFilter/Regex_filter_mode                                                                    |
+| 🟢 PASS |  0.00   | TestShowInterfaceInfo                                                                           |
 | 🟢 PASS |  0.00   | TestCloseInfo                                                                                   |
 | 🟢 PASS |  0.00   | TestMoveCursorUp                                                                                |
 | 🟢 PASS |  0.00   | TestMoveCursorDown                                                                              |
@@ -276,7 +277,7 @@ Tests: ✓ 444 passed | 7 skipped | 0 failed
 | 🟢 PASS |  0.00   | TestShellQuote/single_quote                                                                     |
 | 🟢 PASS |  0.00   | TestShellQuote/glob                                                                             |
 | 🟢 PASS |  0.00   | TestShellQuote/dollar                                                                           |
-| 🟢 PASS |  0.00   | TestShellQuote/semicolon                                                                        |
+| 🟢 PASS |  0.00   | TestWordColor/retry                                                                             |
 | 🟢 PASS |  0.00   | TestShellQuote/double_quotes                                                                    |
 | 🟢 PASS |  0.00   | TestShellQuote/stat_format                                                                      |
 | 🟢 PASS |  0.00   | TestShellQuote/docker_format                                                                    |
@@ -375,7 +376,7 @@ Tests: ✓ 444 passed | 7 skipped | 0 failed
 | 🟢 PASS |  0.00   | TestNextJournalBoot/flag_value_to_all                                                           |
 | 🟢 PASS |  0.00   | TestNextJournalBoot/unknown_value                                                               |
 | 🟢 PASS |  0.00   | TestBuildJournaldArgs                                                                           |
-| 🟢 PASS |  0.00   | TestCommandRegexFilter                                                                          |
+| 🟢 PASS |  0.00   | TestFilter/Fuzzy_filter_mode                                                                    |
 | 🟢 PASS |  0.00   | TestUpdateStatus                                                                                |
 | 🟢 PASS |  0.00   | TestRenderStatusNoHelp                                                                          |
 | 🟢 PASS |  0.00   | TestRenderStatusNarrowAndFallback                                                               |
@@ -389,18 +390,18 @@ Tests: ✓ 444 passed | 7 skipped | 0 failed
 | 🟢 PASS |  0.00   | TestFilterLines                                                                                 |
 | 🟢 PASS |  0.00   | TestTailBytes                                                                                   |
 | 🟢 PASS |  0.00   | TestTailBytes/zero                                                                              |
-| 🟢 PASS |  0.00   | TestWordColor/unblock                                                                           |
+| 🟢 PASS |  0.00   | TestTailBytes/negative                                                                          |
 | 🟢 PASS |  0.00   | TestTailBytes/empty                                                                             |
 | 🟢 PASS |  0.00   | TestTailBytes/less_than_limit                                                                   |
 | 🟢 PASS |  0.00   | TestTailBytes/limit                                                                             |
 | 🟢 PASS |  0.00   | TestTailBytes/no_trailing_newline                                                               |
 | 🟢 PASS |  0.00   | TestTailBytes/exact_limit                                                                       |
-| 🟢 PASS |  0.00   | TestCommandFuzzyFilter                                                                          |
+| 🟢 PASS |  0.00   | TestFilter/Exact_filter_mode                                                                    |
 | 🟢 PASS |  0.00   | TestReadFromOffset                                                                              |
 | 🟢 PASS |  0.00   | TestCommandLineWorkers                                                                          |
 | 🟢 PASS |  0.00   | TestCreateFilterEditor                                                                          |
-| 🟢 PASS |  0.00   | TestCommandExactFilter                                                                          |
-| 🟢 PASS |  0.00   | TestCommandColor                                                                                |
+| 🟢 PASS |  0.00   | TestFilter                                                                                      |
+| 🟢 PASS |  0.00   | TestColor                                                                                       |
 | 🟢 PASS |  0.00   | TestSwitchDate                                                                                  |
 | 🟢 PASS |  0.00   | TestDateFilterFrameColor                                                                        |
 | 🟢 PASS |  0.00   | TestApplyFilterList                                                                             |
@@ -415,9 +416,9 @@ Tests: ✓ 444 passed | 7 skipped | 0 failed
 | 🟢 PASS |  0.00   | TestReadCommandLineBatches/empty                                                                |
 | 🟢 PASS |  0.00   | TestProcessCommandLine                                                                          |
 | 🟢 PASS |  0.00   | TestProcessCommandLineInputErrors                                                               |
-| 🟢 PASS |  0.00   | TestFilter/Regex_filter_mode                                                                    |
+| 🟢 PASS |  0.00   | TestLinuxJournal/Audit                                                                          |
 | 🟢 PASS |  0.00   | TestCommandLineFilters                                                                          |
-| 🟢 PASS |  0.00   | TestFilter/Fuzzy_filter_mode                                                                    |
+| 🟢 PASS |  0.00   | TestWordColor                                                                                   |
 | 🟢 PASS |  0.00   | TestWordColor/GET_len3                                                                          |
 | 🟢 PASS |  0.00   | TestWordColor/PUT_len3                                                                          |
 | 🟢 PASS |  0.00   | TestWordColor/INF_len3                                                                          |
@@ -457,8 +458,8 @@ Tests: ✓ 444 passed | 7 skipped | 0 failed
 | 🟢 PASS |  0.00   | TestWordColor/ERROR_status                                                                      |
 | 🟢 PASS |  0.00   | TestWordColor/ERR_status                                                                        |
 | 🟢 PASS |  0.00   | TestWordColor/CRITICAL_status                                                                   |
-| 🟢 PASS |  0.00   | TestWordColor/CRIT_status                                                                       |
-| 🟢 PASS |  0.00   | TestFilter/Exact_filter_mode                                                                    |
+| 🟢 PASS |  0.00   | TestCreatReport                                                                                 |
+| 🟢 PASS |  0.00   | TestWordColor/ALERT_status                                                                      |
 | 🟢 PASS |  0.00   | TestWordColor/EMERGENCY_status                                                                  |
 | 🟢 PASS |  0.00   | TestWordColor/EMERG_status                                                                      |
 | 🟢 PASS |  0.00   | TestWordColor/FAILURE_status                                                                    |
@@ -467,10 +468,10 @@ Tests: ✓ 444 passed | 7 skipped | 0 failed
 | 🟢 PASS |  0.00   | TestWordColor/user                                                                              |
 | 🟢 PASS |  0.00   | TestWordColor/warning                                                                           |
 | 🟢 PASS |  0.00   | TestWordColor/restart                                                                           |
-| 🟢 PASS |  0.00   | TestWordColor/reconnect                                                                         |
-| 🟢 PASS |  0.00   | TestFormatCommandLine/posix_simple                                                              |
-| 🟢 PASS |  0.00   | TestShowInterfaceInfo                                                                           |
-| 🟢 PASS |  0.00   | TestTailBytes/negative                                                                          |
+| 🟢 PASS |  0.00   | TestCommandColor                                                                                |
+| 🟢 PASS |  0.00   | TestCommandFuzzyFilter                                                                          |
+| 🟢 PASS |  0.00   | TestWordColor/false                                                                             |
+| 🟢 PASS |  0.00   | TestWordColor/unblock                                                                           |
 | 🟢 PASS |  0.00   | TestWordColor/stderr                                                                            |
 | 🟢 PASS |  0.00   | TestWordColor/disconnected                                                                      |
 | 🟢 PASS |  0.00   | TestWordColor/crashed                                                                           |
@@ -499,7 +500,7 @@ Tests: ✓ 444 passed | 7 skipped | 0 failed
 | 🟢 PASS |  0.00   | TestWordColor/unauthorized                                                                      |
 | 🟢 PASS |  0.00   | TestWordColor/forbidden                                                                         |
 | 🟢 PASS |  0.00   | TestWordColor/conflict                                                                          |
-| 🟢 PASS |  0.00   | TestWordColor/false                                                                             |
+| 🟢 PASS |  0.00   | TestWordColor/delimiter                                                                         |
 | 🟢 PASS |  0.00   | TestWordColor/null                                                                              |
 | 🟢 PASS |  0.00   | TestWordColor/nil                                                                               |
 | 🟢 PASS |  0.00   | TestWordColor/none                                                                              |
@@ -613,7 +614,7 @@ Tests: ✓ 444 passed | 7 skipped | 0 failed
 | 🟢 PASS |  0.00   | TestSetupLogging/json                                                                           |
 | 🟢 PASS |  0.00   | TestSetupLogging/error                                                                          |
 | 🟢 PASS |  0.00   | TestFormatCommandLine                                                                           |
-| 🟢 PASS |  0.00   | TestWordColor/retry                                                                             |
+| 🟢 PASS |  0.00   | TestFormatCommandLine/posix_simple                                                              |
 | 🟢 PASS |  0.00   | TestFormatCommandLine/posix_separate_args                                                       |
 | 🟢 PASS |  0.00   | TestFormatCommandLine/posix_arg_with_space                                                      |
 | 🟢 PASS |  0.00   | TestFormatCommandLine/posix_glob                                                                |
@@ -626,12 +627,12 @@ Tests: ✓ 444 passed | 7 skipped | 0 failed
 | 🟢 PASS |  0.00   | TestFormatCommandLine/windows_empty_arg                                                         |
 | 🟢 PASS |  0.00   | TestFormatCommandLine/windows_ampersand                                                         |
 | 🟢 PASS |  0.00   | TestTrimCommandOutput                                                                           |
-| 🟢 PASS |  0.00   | TestCreatReport                                                                                 |
+| 🟢 PASS |  0.00   | TestAppCommandLogging                                                                           |
 | 🟢 PASS |  0.00   | TestAppCommandLogging/success_with_output                                                       |
 | 🟢 PASS |  0.00   | TestAppCommandLogging/failure_with_stderr                                                       |
 | 🟢 PASS |  0.00   | TestAppCommandLogging/empty_output                                                              |
 | 🟢 PASS |  0.00   | TestAppCommandLogging/ssh_mode                                                                  |
-| 🟢 PASS |  0.00   | TestWordColor/delimiter                                                                         |
+| 🟢 PASS |  0.00   | TestAppCommandLogging/logging_disabled                                                          |
 | 🟢 PASS |  0.00   | TestFormatWinEventNative                                                                        |
 | 🟢 PASS |  0.00   | TestWinEventDateFilter                                                                          |
 | 🟢 PASS |  0.00   | TestWinEventLevelRange                                                                          |
@@ -683,7 +684,6 @@ Tests: ✓ 444 passed | 7 skipped | 0 failed
 | 🟡 SKIP |  0.00   | TestWinFiles                                                                                    |
 | 🟡 SKIP |  0.00   | TestWinEvents                                                                                   |
 | 🟡 SKIP |  0.00   | TestDockerContainer/Compose                                                                     |
-| 🟡 SKIP |  0.00   | TestMainInterface                                                                               |
 | 🟡 SKIP |  0.00   | TestWevtapiReadChannel                                                                          |
 | 🟡 SKIP |  0.00   | TestWevtapiReadChannelPriority                                                                  |
 | 🟡 SKIP |  0.00   | TestWevtapiListChannels                                                                         |
@@ -708,7 +708,7 @@ Tests: ✓ 3 passed | 0 skipped | 0 failed
 
 | Status  | Elapsed |                     Package                      | Cover | Pass | Fail | Skip |
 |---------|---------|--------------------------------------------------|-------|------|------|------|
-| 🟢 PASS | 219.19s | github.com/Lifailon/lazyjournal                  | 59.6% | 444  |  0   |  7   |
+| 🟢 PASS | 219.40s | github.com/Lifailon/lazyjournal                  | 71.9% | 445  |  0   |  6   |
 | 🟢 PASS |  0.01s  | github.com/Lifailon/lazyjournal/internal/iouring | 71.8% |  3   |  0   |  0   |
 # 🌿 CHANGELOG
 - [e147313](https://github.com/Lifailon/lazyjournal/commit/e147313): fix get version and issue list for linters to wiki report
@@ -744,6 +744,10 @@ Tests: ✓ 3 passed | 0 skipped | 0 failed
 - [cbb5f70](https://github.com/Lifailon/lazyjournal/commit/cbb5f70): fix test main interface in headless ci
 - [12d4f44](https://github.com/Lifailon/lazyjournal/commit/12d4f44): update linters list
 - [e5c8080](https://github.com/Lifailon/lazyjournal/commit/e5c8080): fix linters
+- [0d570a1](https://github.com/Lifailon/lazyjournal/commit/0d570a1): add script for taking screenshots using termshot within tmux
+- [6ad45ef](https://github.com/Lifailon/lazyjournal/commit/6ad45ef): update demo image
+- [4aa6d92](https://github.com/Lifailon/lazyjournal/commit/4aa6d92): update 0.8.9
+- [079c0b0](https://github.com/Lifailon/lazyjournal/commit/079c0b0): fix test main interface
 # 👮‍♂️ Linters check
 ## Configuration
 **Golangci version**: 2.15.0
@@ -874,455 +878,457 @@ Log reading and coloring performance results when testing on Linux.
 ## Unix file logs
 | Lines | Read | Color | Path |
 |-------|------|-------|------|
-| 71 | 255.707µs | 1.945198ms | /var/log/auth.log |
-| 551 | 542.541µs | 5.155474ms | /var/log/kern.log |
-| 46 | 152.635µs | 2.60096ms | /var/log/audit/audit.log |
-| 1716 | 1.148452ms | 28.274962ms | /var/log/syslog |
-| 25 | 151.412µs | 258.861µs | /var/log/dpkg.log |
-| 9977 | 10.758641ms | 38.348502ms | /var/log/apt/eipp.log.xz |
-| 7 | 119.533µs | 69.781µs | /var/log/apt/history.log |
-| 19 | 101.199µs | 214.412µs | /var/log/apt/term.log |
-| 1 | 16.412446ms | 132.507µs | /var/run/utmp |
-| 1010 | 650.894µs | 31.834101ms | /var/log/cloud-init.log |
-| 6 | 169.988µs | 235.258µs | /var/log/php8.3-fpm.log |
-| 585 | 341.727µs | 15.74606ms | /var/log/dmesg |
-| 1 | 2.123243ms | 57.367µs | /run/utmp |
-| 1 | 2.866195ms | 51.135µs | /var/log/wtmp |
-| 84 | 193.411µs | 408.258µs | /var/log/cloud-init-output.log |
-| 204 | 195.494µs | 3.348205ms | /var/log/waagent.log |
-| 3 | 165.239µs | 103.563µs | /var/log/alternatives.log |
-| 20 | 36.118158ms | 160.342µs | /root/.npm/_logs/2026-11-29T21_59_21_141Z-debug-0.log |
-| 1 | 5.295533ms | 77.614µs | /root/.pulumi/logs/pulumi-20261129T214051-154244-version.log |
-| 18 | 7.59083ms | 149.529µs | /root/.npm/_logs/2026-11-29T21_38_27_510Z-debug-0.log |
-| 9325 | 38.656925ms | 48.756137ms | /root/.npm/_logs/2026-11-29T21_38_03_823Z-debug-0.log |
-| 30 | 5.739494ms | 214.064µs | /root/.npm/_logs/2026-11-29T21_38_38_397Z-debug-0.log |
-| 45 | 5.937734ms | 201.049µs | /root/.config/gcloud/logs/2026.11.29/21.31.54.152051.log |
-| 25 | 4.891292ms | 203.529µs | /root/.azure/logs/telemetry.log |
-| 3 | 5.691614ms | 85.306µs | /root/.azure/commands/2026-11-29.21-21-48.extension_add.21502.log |
-| 3 | 23.402335ms | 67.406µs | /root/.azure/commands/2026-11-29.21-21-55.devops.21610.log |
-| 5510 | 862.98µs | 14.252987ms | /home/runner/actions-runner/cached/2.338.2/_diag/Worker_20261214-091056-utc.log |
-| 71 | 117.198µs | 808.475µs | /var/log/auth.log |
-| 551 | 208.94µs | 2.203942ms | /var/log/kern.log |
-| 15 | 92.312µs | 141.061µs | /var/lib/docker/containers/7f76ff3a9fb27587e060925e76fb94bfedfe67e9940e67f89b4a4d7a45ef51a9/7f76ff3a9fb27587e060925e76fb94bfedfe67e9940e67f89b4a4d7a45ef51a9-json.log |
-| 218 | 175.237µs | 1.53216ms | /var/lib/docker/containers/0e94f42da037b15199e167f4244e03e5df2c445d4f014b66f685cdc5d5d93598/0e94f42da037b15199e167f4244e03e5df2c445d4f014b66f685cdc5d5d93598-json.log |
-| 52 | 131.926µs | 454.866µs | /opt/hca/logs/hosted-compute-agent.log |
-| 158 | 370.102µs | 1.084114ms | /home/runner/actions-runner/cached/2.338.2/_diag/Runner_20261214-091054-utc.log |
-| 472 | 157.985µs | 963.842µs | /home/runner/actions-runner/cached/2.338.2/_diag/pages/f208f01c-cf23-41f8-b92d-71d6ed15c37d_0d10addd-e2d2-53a4-b009-0a259a66aa95_1.log |
-| 46 | 127.056µs | 790.838µs | /var/log/audit/audit.log |
-| 6 | 95.367µs | 92.164µs | /var/log/php8.3-fpm.log |
+| 63 | 148.373µs | 506.609µs | /var/log/auth.log |
+| 565 | 273.445µs | 2.139421ms | /var/log/kern.log |
+| 1 | 9.775576ms | 87.941µs | /var/log/wtmp |
+| 619 | 269.189µs | 3.196021ms | /var/log/dmesg |
+| 25 | 92.618µs | 165.623µs | /var/log/dpkg.log |
+| 9977 | 8.42852ms | 21.107649ms | /var/log/apt/eipp.log.xz |
+| 7 | 128.893µs | 45.165µs | /var/log/apt/history.log |
+| 19 | 51.84µs | 186.551µs | /var/log/apt/term.log |
+| 1 | 1.505757ms | 83.532µs | /var/run/utmp |
+| 46 | 138.436µs | 535.073µs | /var/log/audit/audit.log |
+| 1 | 1.049013ms | 87.244µs | /run/utmp |
+| 1742 | 889.379µs | 9.639258ms | /var/log/syslog |
+| 6 | 98.013µs | 88.87µs | /var/log/php8.3-fpm.log |
+| 1058 | 472.977µs | 7.918161ms | /var/log/cloud-init.log |
+| 85 | 123.925µs | 285.342µs | /var/log/cloud-init-output.log |
+| 204 | 130.928µs | 1.805828ms | /var/log/waagent.log |
+| 3 | 114.96µs | 49.419µs | /var/log/alternatives.log |
+| 20 | 21.140929ms | 122.428µs | /root/.npm/_logs/2026-11-29T21_59_21_141Z-debug-0.log |
+| 1 | 84.896834ms | 82.953µs | /root/.pulumi/logs/pulumi-20261129T214051-154244-version.log |
+| 18 | 10.111262ms | 80.613µs | /root/.npm/_logs/2026-11-29T21_38_27_510Z-debug-0.log |
+| 9325 | 59.29268ms | 25.997584ms | /root/.npm/_logs/2026-11-29T21_38_03_823Z-debug-0.log |
+| 30 | 9.465347ms | 127.649µs | /root/.npm/_logs/2026-11-29T21_38_38_397Z-debug-0.log |
+| 45 | 26.128846ms | 165.979µs | /root/.config/gcloud/logs/2026.11.29/21.31.54.152051.log |
+| 25 | 16.493556ms | 162.611µs | /root/.azure/logs/telemetry.log |
+| 3 | 5.843607ms | 46.886µs | /root/.azure/commands/2026-11-29.21-21-48.extension_add.21502.log |
+| 3 | 39.525244ms | 37.924µs | /root/.azure/commands/2026-11-29.21-21-55.devops.21610.log |
+| 5485 | 669.603µs | 12.160604ms | /home/runner/actions-runner/cached/2.338.2/_diag/Worker_20261215-085013-utc.log |
+| 565 | 230.353µs | 2.012643ms | /var/log/kern.log |
+| 63 | 150.147µs | 278.329µs | /var/log/auth.log |
+| 15 | 116.945µs | 88.054µs | /var/lib/docker/containers/c1f38e4726257263938e58951af7532bafdd487db373d3f49e642f002edb3a94/c1f38e4726257263938e58951af7532bafdd487db373d3f49e642f002edb3a94-json.log |
+| 218 | 117.651µs | 1.263609ms | /var/lib/docker/containers/5e29fbc0d3a9802b22e39b3d1fe11d881a809bbd9323ca91f47ec9326c840759/5e29fbc0d3a9802b22e39b3d1fe11d881a809bbd9323ca91f47ec9326c840759-json.log |
+| 52 | 123.508µs | 350.375µs | /opt/hca/logs/hosted-compute-agent.log |
+| 157 | 128.276µs | 399.226µs | /home/runner/actions-runner/cached/2.338.2/_diag/Runner_20261215-085011-utc.log |
+| 470 | 144.84µs | 1.395488ms | /home/runner/actions-runner/cached/2.338.2/_diag/pages/4275a77a-cd4c-4278-af53-7fe9b2fcb107_a330b962-b8ec-5ba7-af11-d96683f8fb02_1.log |
+| 46 | 93.031µs | 307.674µs | /var/log/audit/audit.log |
+| 6 | 80.04µs | 69.386µs | /var/log/php8.3-fpm.log |
 ## System logs
 | Lines | Read | Color | Journal Name |
 |-------|------|-------|--------------|
-| 3289 | 97.818159ms | 17.942784ms | _all |
-| 6 | 4.347969ms | 88.375µs | [exited/enabled] apparmor.service |
-| 2 | 3.893741ms | 25.107µs | [dead] apport-autoreport.service |
-| 2 | 3.772595ms | 26.44µs | [dead/not-found] apport.service |
-| 2 | 3.767196ms | 24.726µs | [dead] apt-daily.service |
-| 34 | 4.365212ms | 187.588µs | [running/enabled] auditd.service |
-| 7 | 3.993518ms | 121.514µs | [exited/enabled] blk-availability.service |
-| 15 | 4.074248ms | 103.243µs | [running/enabled] chrony.service |
-| 7 | 3.919991ms | 85.032µs | [exited/enabled] cloud-config.service |
-| 15 | 3.984491ms | 125.656µs | [exited/enabled] cloud-final.service |
-| 2 | 3.609862ms | 26.239µs | [dead] cloud-init-hotplugd.service |
-| 44 | 4.756691ms | 355.44µs | [exited/enabled] cloud-init-local.service |
-| 87 | 5.918267ms | 389.124µs | [exited/enabled] cloud-init.service |
-| 2 | 3.60204ms | 32.25µs | [dead/not-found] connman.service |
-| 2 | 3.575118ms | 21.638µs | [dead/not-found] console-screen.service |
-| 3 | 3.756786ms | 55.309µs | [exited/enabled] console-setup.service |
-| 101 | 6.636216ms | 1.204784ms | [running/enabled] containerd.service |
-| 9 | 4.045853ms | 106.844µs | [running/enabled] cron.service |
-| 10 | 4.054041ms | 117.313µs | [running] dbus.service |
-| 2 | 3.789908ms | 27.752µs | [dead/not-found] display-manager.service |
-| 2 | 3.65147ms | 25.207µs | [dead] dm-event.service |
-| 3 | 3.823533ms | 52.505µs | [dead/enabled] dmesg.service |
-| 23 | 4.360031ms | 254.898µs | [running/enabled] docker.service |
-| 4 | 3.845161ms | 44.864µs | [dead] dpkg-db-backup.service |
-| 4 | 3.851854ms | 61.698µs | [dead] e2scrub_all.service |
-| 4 | 3.766174ms | 91.307µs | [dead/enabled] e2scrub_reap.service |
-| 2 | 3.646721ms | 26.86µs | [dead] emergency.service |
-| 5 | 3.807131ms | 70.554µs | [dead/enabled] ephemeral-disk-warning.service |
-| 2 | 3.616876ms | 28.142µs | [dead/not-found] fcoe.service |
-| 10 | 3.972399ms | 111.475µs | [exited/enabled] finalrd.service |
-| 2 | 3.5925ms | 25.067µs | [dead/not-found] firewalld.service |
-| 2 | 3.630711ms | 25.708µs | [dead] fstrim.service |
-| 2 | 3.681626ms | 43.731µs | [dead] getty-static.service |
-| 6 | 3.899963ms | 114.604µs | [running] getty@tty1.service |
-| 4 | 4.129642ms | 75.955µs | [dead/enabled] grub-common.service |
-| 4 | 3.866054ms | 83.19µs | [dead/enabled] grub-initrd-fallback.service |
-| 14 | 4.067175ms | 122.365µs | [running/enabled] haveged.service |
-| 81 | 5.504829ms | 621.684µs | [running/enabled] hosted-compute-agent.service |
-| 2 | 3.776072ms | 59.521µs | [dead/enabled] hv-fcopy-daemon.service |
-| 8 | 3.83354ms | 79.218µs | [running/enabled] hv-kvp-daemon.service |
-| 2 | 3.642583ms | 32.781µs | [dead/enabled] hv-vss-daemon.service |
-| 2 | 3.606717ms | 21.105µs | [dead/not-found] hv_kvp_daemon.service |
-| 2 | 3.56548ms | 30.737µs | [dead] initrd-cleanup.service |
-| 2 | 3.534732ms | 19.727µs | [dead] initrd-parse-etc.service |
-| 2 | 3.569758ms | 24.987µs | [dead] initrd-switch-root.service |
-| 2 | 3.48517ms | 19.611µs | [dead] initrd-udevadm-cleanup-db.service |
-| 2 | 3.601657ms | 30.647µs | [dead/not-found] iscsi-shutdown.service |
-| 2 | 3.80682ms | 30.387µs | [dead/disabled] iscsid.service |
-| 2 | 3.529763ms | 23.329µs | [dead/not-found] kbd.service |
-| 2 | 3.582075ms | 43.582µs | [exited/enabled] keyboard-setup.service |
-| 2 | 3.616116ms | 37.961µs | [exited] kmod-static-nodes.service |
-| 2 | 3.611285ms | 87.494µs | [dead] ldconfig.service |
-| 4 | 3.77511ms | 77.004µs | [dead] logrotate.service |
-| 2 | 4.136924ms | 28.663µs | [dead/not-found] lvm2-activation-early.service |
-| 2 | 3.492683ms | 25.187µs | [dead] lvm2-lvmpolld.service |
-| 6 | 3.778416ms | 82.264µs | [exited/enabled] lvm2-monitor.service |
-| 2 | 3.512822ms | 20.348µs | [dead] man-db.service |
-| 11 | 3.866301ms | 161.33µs | [running/enabled] ModemManager.service |
-| 3 | 3.600264ms | 46.467µs | [dead] modprobe@configfs.service |
-| 3 | 3.60309ms | 43.501µs | [dead] modprobe@dm_mod.service |
-| 3 | 3.603631ms | 42.91µs | [dead] modprobe@drm.service |
-| 3 | 3.622485ms | 45.905µs | [dead] modprobe@efi_pstore.service |
-| 3 | 3.66217ms | 41.879µs | [dead] modprobe@fuse.service |
-| 3 | 3.693448ms | 102.152µs | [dead] modprobe@loop.service |
-| 3 | 3.796307ms | 45.127µs | [dead] modprobe@nvme_fabrics.service |
-| 2 | 3.524583ms | 20.758µs | [dead] motd-news.service |
-| 10 | 3.813261ms | 95.972µs | [running/enabled] multipathd.service |
-| 4 | 3.677743ms | 81.753µs | [dead] netplan-ovs-cleanup.service |
-| 27 | 4.32675ms | 209.596µs | [running/enabled] networkd-dispatcher.service |
-| 2 | 3.49598ms | 25.568µs | [dead/not-found] networking.service |
-| 2 | 3.491562ms | 23.354µs | [dead/not-found] NetworkManager.service |
-| 2 | 3.592951ms | 25.037µs | [dead/not-found] ntp.service |
-| 2 | 3.55491ms | 19.504µs | [dead/not-found] ntpsec.service |
-| 2 | 3.68871ms | 85.008µs | [dead/enabled] nvmefc-boot-connections.service |
-| 4 | 3.672219ms | 61.505µs | [dead/enabled] nvmf-autoconnect.service |
-| 2 | 3.718745ms | 48.591µs | [dead/enabled] open-iscsi.service |
-| 2 | 3.61931ms | 39.835µs | [dead/enabled] open-vm-tools.service |
-| 2 | 3.51242ms | 26.539µs | [dead/not-found] openntpd.service |
-| 2 | 3.484929ms | 20.921µs | [dead/not-found] ovsdb-server.service |
-| 4 | 3.719912ms | 60.553µs | [running] packagekit.service |
-| 7 | 3.762637ms | 84.969µs | [running/enabled] php8.3-fpm.service |
-| 4 | 3.688659ms | 53.004µs | [dead] phpsessionclean.service |
-| 6 | 3.775581ms | 116.943µs | [exited] plymouth-quit-wait.service |
-| 6 | 3.76926ms | 51.025µs | [exited] plymouth-quit.service |
-| 3 | 3.718351ms | 61.169µs | [exited] plymouth-read-write.service |
-| 2 | 3.912497ms | 60.283µs | [dead] plymouth-start.service |
-| 2 | 3.5386ms | 29.786µs | [dead] plymouth-switch-root.service |
-| 4 | 3.782625ms | 64.48µs | [dead/enabled] podman-auto-update.service |
-| 4 | 3.679512ms | 66.327µs | [dead/enabled] podman-clean-transient.service |
-| 15 | 4.033422ms | 188.188µs | [exited/enabled] podman-restart.service |
-| 12 | 3.7749ms | 98.096µs | [dead/enabled] podman.service |
-| 12 | 3.932193ms | 95.791µs | [running] polkit.service |
-| 2 | 3.666958ms | 50.735µs | [dead/enabled] pollinate.service |
-| 83 | 5.284936ms | 562.086µs | [exited/enabled] primer.service |
-| 2 | 3.505107ms | 21.41µs | [dead/not-found] rbdmap.service |
-| 2 | 3.56097ms | 23.944µs | [dead] rc-local.service |
-| 2 | 3.602759ms | 25.878µs | [dead] rescue.service |
-| 12 | 3.860901ms | 170.235µs | [running/enabled] rsyslog.service |
-| 1180 | 27.748532ms | 3.612998ms | [dead/enabled] secureboot-db.service |
-| 6 | 3.831808ms | 84.305µs | [running] serial-getty@ttyS0.service |
-| 3 | 3.770492ms | 67.045µs | [exited/enabled] setvtrgb.service |
-| 4 | 3.65141ms | 99.596µs | [exited/enabled] snapd.apparmor.service |
-| 2 | 3.575517ms | 61.274µs | [dead/enabled] snapd.autoimport.service |
-| 2 | 3.60324ms | 40.796µs | [dead/enabled] snapd.core-fixup.service |
-| 2 | 3.510226ms | 24.817µs | [dead] snapd.failure.service |
-| 2 | 3.659455ms | 40.706µs | [dead/enabled] snapd.recovery-chooser-trigger.service |
-| 6 | 3.800808ms | 90.652µs | [exited/enabled] snapd.seeded.service |
-| 22 | 4.145842ms | 173.311µs | [dead/enabled] snapd.service |
-| 2 | 3.566051ms | 25.434µs | [dead] snapd.snap-repair.service |
-| 2 | 3.571851ms | 54.13µs | [dead/enabled] snapd.system-shutdown.service |
-| 8 | 3.789307ms | 83.927µs | [exited] sphinxsearch.service |
-| 5 | 3.726961ms | 78.241µs | [dead/disabled] ssh.service |
-| 2 | 3.570429ms | 30.086µs | [dead/not-found] sshd-keygen.service |
-| 2 | 3.557815ms | 21.828µs | [dead/not-found] sshd.service |
-| 2 | 3.685884ms | 76.463µs | [dead/enabled] ssl-cert.service |
-| 2 | 3.492243ms | 24.927µs | [dead] sysstat-collect.service |
-| 2 | 3.618699ms | 24.796µs | [dead] sysstat-summary.service |
-| 6 | 3.728253ms | 81.132µs | [exited/enabled] sysstat.service |
-| 2 | 3.491822ms | 24.807µs | [dead] systemd-ask-password-console.service |
-| 2 | 3.467788ms | 19.225µs | [dead] systemd-ask-password-plymouth.service |
-| 2 | 3.573164ms | 28.413µs | [dead] systemd-ask-password-wall.service |
-| 2 | 3.610927ms | 29.951µs | [dead] systemd-battery-check.service |
-| 7 | 4.590601ms | 110.351µs | [exited] systemd-binfmt.service |
-| 2 | 3.653513ms | 28.594µs | [dead] systemd-bsod.service |
-| 2 | 3.687256ms | 42.891µs | [dead] systemd-firstboot.service |
-| 6 | 3.836034ms | 77.581µs | [exited] systemd-fsck-root.service |
-| 7 | 3.774439ms | 144.421µs | [exited] systemd-fsck@dev-disk-by\x2dlabel-BOOT.service |
-| 8 | 3.779489ms | 63.979µs | [exited] systemd-fsck@dev-disk-by\x2duuid-6D14\x2d7413.service |
-| 3 | 3.658883ms | 61.314µs | [dead] systemd-fsckd.service |
-| 2 | 3.529682ms | 22.352µs | [dead] systemd-hibernate-resume.service |
-| 2 | 3.543739ms | 21.85µs | [dead] systemd-hibernate.service |
-| 2 | 3.561792ms | 45.906µs | [dead] systemd-hwdb-update.service |
-| 2 | 3.561442ms | 25.377µs | [dead] systemd-hybrid-sleep.service |
-| 2 | 3.510026ms | 25.287µs | [dead] systemd-initctl.service |
-| 2 | 3.600595ms | 54.742µs | [dead] systemd-journal-catalog-update.service |
-| 3 | 3.632274ms | 50.023µs | [exited] systemd-journal-flush.service |
-| 14 | 3.900064ms | 130.734µs | [running] systemd-journald.service |
-| 12 | 3.866411ms | 184.022µs | [running] systemd-logind.service |
-| 2 | 3.643275ms | 44.604µs | [dead] systemd-machine-id-commit.service |
-| 8 | 3.776483ms | 79.276µs | [exited] systemd-modules-load.service |
-| 6 | 3.697776ms | 69.394µs | [exited/enabled] systemd-networkd-wait-online.service |
-| 39 | 4.647287ms | 197.45µs | [running/enabled] systemd-networkd.service |
-| 2 | 3.500719ms | 27.502µs | [dead/not-found] systemd-oomd.service |
-| 2 | 3.512621ms | 21.067µs | [dead] systemd-pcrmachine.service |
-| 2 | 3.495499ms | 19.306µs | [dead] systemd-pcrphase-initrd.service |
-| 2 | 3.618629ms | 58.619µs | [dead] systemd-pcrphase-sysinit.service |
-| 2 | 3.614471ms | 48.401µs | [dead] systemd-pcrphase.service |
-| 2 | 3.616875ms | 42.83µs | [dead/enabled] systemd-pstore.service |
-| 2 | 3.560861ms | 25.958µs | [dead] systemd-quotacheck.service |
-| 7 | 3.822809ms | 147.211µs | [exited] systemd-random-seed.service |
-| 6 | 3.80705ms | 79.993µs | [exited] systemd-remount-fs.service |
-| 2 | 3.62524ms | 58.659µs | [dead] systemd-repart.service |
-| 18 | 4.103433ms | 195.297µs | [running/enabled] systemd-resolved.service |
-| 2 | 3.504797ms | 61.759µs | [dead] systemd-rfkill.service |
-| 2 | 3.508494ms | 29.324µs | [dead] systemd-soft-reboot.service |
-| 2 | 3.574897ms | 20.681µs | [dead] systemd-suspend-then-hibernate.service |
-| 2 | 3.543729ms | 31.037µs | [dead] systemd-suspend.service |
-| 6 | 3.747129ms | 69.13µs | [exited] systemd-sysctl.service |
-| 2 | 3.566201ms | 21.081µs | [dead/disabled] systemd-sysext.service |
-| 2 | 3.697726ms | 50.484µs | [dead] systemd-sysusers.service |
-| 2 | 3.566501ms | 24.154µs | [dead] systemd-tmpfiles-clean.service |
-| 6 | 3.778527ms | 85.266µs | [exited] systemd-tmpfiles-setup-dev-early.service |
-| 6 | 3.730267ms | 78.94µs | [exited] systemd-tmpfiles-setup-dev.service |
-| 15 | 4.052778ms | 126.353µs | [exited] systemd-tmpfiles-setup.service |
-| 2 | 3.599904ms | 28.493µs | [dead] systemd-tpm2-setup-early.service |
-| 2 | 3.647071ms | 56.164µs | [dead] systemd-tpm2-setup.service |
-| 2 | 3.598912ms | 28.523µs | [dead] systemd-udev-settle.service |
-| 2 | 3.696093ms | 43.731µs | [exited] systemd-udev-trigger.service |
-| 20 | 4.018044ms | 200.845µs | [running] systemd-udevd.service |
-| 2 | 3.666449ms | 41.357µs | [dead] systemd-update-done.service |
-| 4 | 3.640048ms | 71.954µs | [dead] systemd-update-utmp-runlevel.service |
-| 7 | 3.845442ms | 95.689µs | [exited] systemd-update-utmp.service |
-| 7 | 3.853527ms | 114.651µs | [exited] systemd-user-sessions.service |
-| 2 | 3.535033ms | 24.536µs | [dead/not-found] systemd-vconsole-setup.service |
-| 2 | 3.479349ms | 24.586µs | [dead] tpm-udev.service |
-| 2 | 3.567222ms | 23.955µs | [dead/not-found] ua-auto-attach.service |
-| 2 | 3.647686ms | 51.606µs | [dead/enabled] ua-reboot-cmds.service |
-| 2 | 3.481733ms | 25.207µs | [dead] ua-timer.service |
-| 2 | 3.515085ms | 19.541µs | [dead/not-found] ubuntu-advantage-cloud-id-shim.service |
-| 7 | 3.844119ms | 294.549µs | [dead/enabled] ubuntu-advantage.service |
-| 10 | 4.096705ms | 94.975µs | [running/enabled] udisks2.service |
-| 3 | 3.652402ms | 50.794µs | [exited/enabled] ufw.service |
-| 2 | 3.532799ms | 18.675µs | [dead] update-notifier-download.service |
-| 2 | 3.574416ms | 20.145µs | [dead] update-notifier-motd.service |
-| 7 | 3.757708ms | 87.954µs | [exited] user-runtime-dir@1001.service |
-| 50 | 5.261392ms | 328.719µs | [running] user@1001.service |
-| 2 | 3.503694ms | 25.718µs | [dead] uuidd.service |
-| 2 | 3.620021ms | 39.133µs | [dead/enabled] vgauth.service |
-| 20 | 3.969072ms | 220.448µs | [exited/enabled] walinuxagent-network-setup.service |
-| 169 | 7.691343ms | 1.135585ms | [running/enabled] walinuxagent.service |
-| 2 | 3.480611ms | 24.957µs | [dead/not-found] zfs-mount.service |
-| 2 | 3.447359ms | 21.373µs | [dead/disabled] apache-htcacheclean.service |
-| 2 | 3.524763ms | 24.715µs | [dead/disabled] apache-htcacheclean@.service |
-| 2 | 3.519524ms | 20.57µs | [dead/disabled] apache2.service |
-| 2 | 3.438232ms | 33.683µs | [dead/disabled] apache2@.service |
-| 2 | 3.614731ms | 49.722µs | [dead/disabled] chrony-wait.service |
-| 2 | 3.420109ms | 18.494µs | [dead/disabled] console-getty.service |
-| 2 | 3.526266ms | 25.167µs | [dead/disabled] debug-shell.service |
-| 2 | 3.48027ms | 24.056µs | [dead/enabled] getty@.service |
-| 2 | 3.404569ms | 23.774µs | [dead/disabled] intel-sgx-load-module.service |
-| 2 | 3.448481ms | 24.416µs | [dead/disabled] mysql.service |
-| 2 | 3.38891ms | 23.825µs | [dead/disabled] nftables.service |
-| 2 | 3.399149ms | 23.283µs | [dead/disabled] nginx.service |
-| 2 | 3.482314ms | 24.145µs | [dead/disabled] pg_receivewal@.service |
-| 2 | 3.480191ms | 19.939µs | [dead/disabled] podman-kube@.service |
-| 2 | 3.602148ms | 38.812µs | [dead/disabled] postgresql.service |
-| 2 | 3.533359ms | 21.608µs | [dead/disabled] rsync.service |
-| 2 | 3.44738ms | 31.659µs | [dead/disabled] session-manager-plugin.service |
-| 2 | 3.414969ms | 28.363µs | [dead/disabled] systemd-boot-check-no-failures.service |
-| 2 | 3.416051ms | 24.296µs | [dead/disabled] systemd-confext.service |
-| 2 | 3.407074ms | 36.889µs | [dead/disabled] systemd-network-generator.service |
-| 2 | 3.389821ms | 17.011µs | [dead/disabled] systemd-networkd-wait-online@.service |
-| 2 | 3.460553ms | 20.888µs | [dead/disabled] systemd-pcrlock-file-system.service |
-| 2 | 3.572623ms | 27.862µs | [dead/disabled] systemd-pcrlock-firmware-code.service |
-| 2 | 3.494707ms | 19.845µs | [dead/disabled] systemd-pcrlock-firmware-config.service |
-| 2 | 3.39456ms | 29.805µs | [dead/disabled] systemd-pcrlock-machine-id.service |
-| 2 | 3.425799ms | 22.672µs | [dead/disabled] systemd-pcrlock-make-policy.service |
-| 2 | 3.379162ms | 24.415µs | [dead/disabled] systemd-pcrlock-secureboot-authority.service |
-| 2 | 3.400722ms | 23.964µs | [dead/disabled] systemd-pcrlock-secureboot-policy.service |
-| 2 | 3.424426ms | 25.156µs | [dead/disabled] systemd-time-wait-sync.service |
-| 3145 | 62.155537ms | 15.167572ms | _all |
-| 2 | 4.018093ms | 20.949µs | [dead/disabled] apache-htcacheclean.service |
-| 2 | 3.602779ms | 25.277µs | [dead/disabled] apache-htcacheclean@.service |
-| 2 | 3.466866ms | 24.726µs | [dead/disabled] apache2.service |
-| 2 | 3.457338ms | 24.857µs | [dead/disabled] apache2@.service |
-| 2 | 3.441368ms | 20.547µs | [dead/enabled] apparmor.service |
-| 2 | 3.381306ms | 29.996µs | [dead/enabled] auditd.service |
-| 2 | 3.459442ms | 23.764µs | [dead/enabled] blk-availability.service |
-| 2 | 3.445225ms | 24.756µs | [dead/disabled] chrony-wait.service |
-| 2 | 3.411042ms | 24.516µs | [dead/enabled] chrony.service |
-| 2 | 3.37801ms | 22.264µs | [dead/enabled] cloud-config.service |
-| 2 | 3.394801ms | 28.763µs | [dead/enabled] cloud-final.service |
-| 2 | 3.435077ms | 25.277µs | [dead/enabled] cloud-init-local.service |
-| 2 | 3.471253ms | 20.817µs | [dead/enabled] cloud-init.service |
-| 2 | 3.410968ms | 51.276µs | [dead/disabled] console-getty.service |
-| 2 | 3.411017ms | 25.627µs | [dead/enabled] console-setup.service |
-| 2 | 3.422643ms | 24.776µs | [dead/enabled] containerd.service |
-| 2 | 3.414357ms | 18.766µs | [dead/enabled] cron.service |
-| 2 | 3.398358ms | 47.579µs | [dead/disabled] debug-shell.service |
-| 2 | 3.418916ms | 23.704µs | [dead/enabled] dmesg.service |
-| 2 | 3.424587ms | 20.092µs | [dead/enabled] docker.service |
-| 2 | 3.413185ms | 32.02µs | [dead/enabled] e2scrub_reap.service |
-| 2 | 3.365226ms | 25.07µs | [dead/enabled] ephemeral-disk-warning.service |
-| 2 | 3.46955ms | 41.888µs | [dead/enabled] finalrd.service |
-| 2 | 3.428855ms | 24.867µs | [dead/enabled] getty@.service |
-| 2 | 3.419737ms | 20.797µs | [dead/enabled] grub-common.service |
-| 2 | 3.33531ms | 30.738µs | [dead/enabled] grub-initrd-fallback.service |
-| 2 | 3.347423ms | 23.995µs | [dead/enabled] haveged.service |
-| 2 | 3.454072ms | 19.529µs | [dead/enabled] hosted-compute-agent.service |
-| 2 | 3.451014ms | 49.292µs | [dead/enabled] hv-fcopy-daemon.service |
-| 2 | 3.396073ms | 25.121µs | [dead/enabled] hv-kvp-daemon.service |
-| 2 | 3.336873ms | 27.872µs | [dead/enabled] hv-vss-daemon.service |
-| 2 | 3.387608ms | 24.556µs | [dead/disabled] intel-sgx-load-module.service |
-| 2 | 3.419497ms | 32.54µs | [dead/disabled] iscsid.service |
-| 2 | 3.412634ms | 23.654µs | [dead/enabled] keyboard-setup.service |
-| 2 | 3.433503ms | 46.086µs | [dead/enabled] lvm2-monitor.service |
-| 2 | 3.775571ms | 25.638µs | [dead/enabled] ModemManager.service |
-| 2 | 3.383259ms | 24.456µs | [dead/enabled] multipathd.service |
-| 2 | 3.317357ms | 24.953µs | [dead/disabled] mysql.service |
-| 2 | 3.368442ms | 21.78µs | [dead/enabled] networkd-dispatcher.service |
-| 2 | 3.328257ms | 17.423µs | [dead/disabled] nftables.service |
-| 2 | 3.361278ms | 20.484µs | [dead/disabled] nginx.service |
-| 2 | 3.471494ms | 37.59µs | [dead/enabled] nvmefc-boot-connections.service |
-| 2 | 3.454342ms | 25.087µs | [dead/enabled] nvmf-autoconnect.service |
-| 2 | 3.416902ms | 24.245µs | [dead/enabled] open-iscsi.service |
-| 2 | 3.499486ms | 31.95µs | [dead/enabled] open-vm-tools.service |
-| 2 | 3.417213ms | 19.815µs | [dead/disabled] pg_receivewal@.service |
-| 2 | 3.371928ms | 38.743µs | [dead/enabled] php8.3-fpm.service |
-| 2 | 3.32436ms | 23.784µs | [dead/enabled] podman-auto-update.service |
-| 2 | 3.333337ms | 20.38µs | [dead/enabled] podman-clean-transient.service |
-| 2 | 3.480471ms | 30.597µs | [dead/disabled] podman-kube@.service |
-| 2 | 3.435146ms | 12.644µs | [dead/enabled] podman-restart.service |
-| 2 | 3.37319ms | 24.215µs | [dead/enabled] podman.service |
-| 2 | 3.387517ms | 24.512µs | [dead/enabled] pollinate.service |
-| 2 | 3.425328ms | 21.408µs | [dead/disabled] postgresql.service |
-| 2 | 3.282732ms | 26.018µs | [dead/enabled] primer.service |
-| 2 | 3.366942ms | 26.607µs | [dead/disabled] rsync.service |
-| 2 | 3.312117ms | 29.635µs | [dead/enabled] rsyslog.service |
-| 2 | 3.347302ms | 19.609µs | [dead/enabled] secureboot-db.service |
-| 2 | 3.377305ms | 23.894µs | [dead/disabled] session-manager-plugin.service |
-| 2 | 3.330611ms | 24.596µs | [dead/enabled] setvtrgb.service |
-| 2 | 3.31897ms | 24.739µs | [dead/enabled] snapd.apparmor.service |
-| 2 | 3.302409ms | 26.88µs | [dead/enabled] snapd.autoimport.service |
-| 2 | 3.330291ms | 19.525µs | [dead/enabled] snapd.core-fixup.service |
-| 2 | 3.466905ms | 29.115µs | [dead/enabled] snapd.recovery-chooser-trigger.service |
-| 2 | 3.407816ms | 23.725µs | [dead/enabled] snapd.seeded.service |
-| 2 | 3.461375ms | 22.323µs | [dead/enabled] snapd.service |
-| 2 | 3.379322ms | 24.025µs | [dead/enabled] snapd.system-shutdown.service |
-| 2 | 3.39401ms | 20.731µs | [dead/disabled] ssh.service |
-| 2 | 3.432121ms | 23.734µs | [dead/enabled] ssl-cert.service |
-| 2 | 3.400301ms | 25.758µs | [dead/enabled] sysstat.service |
-| 2 | 3.455855ms | 26.199µs | [dead/disabled] systemd-boot-check-no-failures.service |
-| 2 | 3.433814ms | 24.546µs | [dead/disabled] systemd-confext.service |
-| 2 | 3.43667ms | 20.426µs | [dead/disabled] systemd-network-generator.service |
-| 2 | 3.42166ms | 27.311µs | [dead/enabled] systemd-networkd-wait-online.service |
-| 2 | 3.445287ms | 22.011µs | [dead/disabled] systemd-networkd-wait-online@.service |
-| 2 | 3.424096ms | 39.554µs | [dead/enabled] systemd-networkd.service |
-| 2 | 3.427002ms | 28.102µs | [dead/disabled] systemd-pcrlock-file-system.service |
-| 2 | 3.384823ms | 25.157µs | [dead/disabled] systemd-pcrlock-firmware-code.service |
-| 2 | 3.37261ms | 24.997µs | [dead/disabled] systemd-pcrlock-firmware-config.service |
-| 2 | 3.358754ms | 20.588µs | [dead/disabled] systemd-pcrlock-machine-id.service |
-| 2 | 3.457007ms | 28.353µs | [dead/disabled] systemd-pcrlock-make-policy.service |
-| 2 | 3.676807ms | 31.138µs | [dead/disabled] systemd-pcrlock-secureboot-authority.service |
-| 2 | 3.51196ms | 20.127µs | [dead/disabled] systemd-pcrlock-secureboot-policy.service |
-| 2 | 3.472406ms | 26.73µs | [dead/enabled] systemd-pstore.service |
-| 2 | 3.395993ms | 21.398µs | [dead/enabled] systemd-resolved.service |
-| 2 | 3.552766ms | 37.961µs | [dead/disabled] systemd-sysext.service |
-| 2 | 3.449563ms | 27.351µs | [dead/disabled] systemd-time-wait-sync.service |
-| 2 | 3.441778ms | 25.247µs | [dead/enabled] ua-reboot-cmds.service |
-| 2 | 3.438903ms | 21.159µs | [dead/enabled] ubuntu-advantage.service |
-| 2 | 3.41041ms | 24.746µs | [dead/enabled] udisks2.service |
-| 2 | 3.487854ms | 25.096µs | [dead/enabled] ufw.service |
-| 2 | 3.378701ms | 24.355µs | [dead/enabled] vgauth.service |
-| 2 | 3.434174ms | 25.822µs | [dead/enabled] walinuxagent-network-setup.service |
-| 2 | 3.402115ms | 26.409µs | [dead/enabled] walinuxagent.service |
-| 2 | 3.732991ms | 57.828µs | (cron) |
-| 2 | 3.622646ms | 44.854µs | (haveged) |
-| 3 | 3.540422ms | 57.675µs | (sd-pam) |
-| 2 | 3.616705ms | 47.048µs | (systemd) |
-| 17 | 3.927694ms | 223.188µs | (udev-worker) |
-| 3 | 3.570867ms | 60.185µs | KVP |
-| 6 | 3.696113ms | 79.559µs | ModemManager |
-| 2 | 3.461396ms | 31.228µs | PackageKit |
-| 3289 | 93.315799ms | 16.655858ms | _all |
-| 4 | 4.426616ms | 55.464µs | apparmor.systemd |
-| 3 | 3.747479ms | 53.112µs | auditd |
-| 30 | 4.278729ms | 205.516µs | augenrules |
-| 2 | 3.794076ms | 40.245µs | blkdeactivate |
-| 10 | 3.882571ms | 85.8µs | chronyd |
-| 91 | 5.297589ms | 991.486µs | cloud-init |
-| 95 | 5.541635ms | 626.617µs | containerd |
-| 3 | 3.643615ms | 54.442µs | cron |
-| 8 | 3.787283ms | 119.714µs | dbus-daemon |
-| 38 | 4.298777ms | 238.625µs | dhcpcd |
-| 18 | 3.911214ms | 183.218µs | dockerd |
-| 3 | 3.544551ms | 40.012µs | finalrd |
-| 9 | 3.747245ms | 95.578µs | haveged |
-| 52 | 4.748065ms | 975.319µs | hosted-compute-agent |
-| 554 | 15.0726ms | 3.114191ms | kernel |
-| 3 | 3.621945ms | 53.71µs | mount |
-| 5 | 3.548969ms | 67.502µs | multipathd |
-| 2 | 3.626457ms | 33.202µs | networkctl |
-| 9 | 4.05888ms | 179.385µs | networkd-dispatcher |
-| 2 | 3.516768ms | 40.956µs | passwd |
-| 14 | 3.808883ms | 146.008µs | podman |
-| 6 | 3.608469ms | 77.811µs | polkitd |
-| 45 | 4.497477ms | 364.524µs | primer |
-| 185 | 7.875383ms | 1.729189ms | python3 |
-| 7 | 3.808753ms | 117.129µs | rsyslogd |
-| 1177 | 25.27137ms | 5.175447ms | sbkeysync |
-| 3 | 3.972539ms | 61.054µs | sh |
-| 19 | 4.154288ms | 216.431µs | snapd |
-| 2 | 3.80219ms | 42.459µs | snapd-apparmor |
-| 2 | 3.61453ms | 34.534µs | sphinxsearch |
-| 3 | 3.604983ms | 45.175µs | sshd |
-| 67 | 5.107546ms | 381.422µs | sudo |
-| 750 | 27.058353ms | 4.447403ms | systemd |
-| 5 | 3.694029ms | 89.29µs | systemd-fsck |
-| 13 | 3.742146ms | 280.036µs | systemd-fstab-generator |
-| 14 | 4.093892ms | 152.455µs | systemd-journald |
-| 7 | 3.73189ms | 79.245µs | systemd-logind |
-| 4 | 3.683189ms | 45.541µs | systemd-modules-load |
-| 34 | 4.358428ms | 240.665µs | systemd-networkd |
-| 6 | 3.684692ms | 105.31µs | systemd-resolved |
-| 3 | 3.557532ms | 44.075µs | systemd-shutdown |
-| 2 | 3.573875ms | 31.318µs | systemd-tmpfiles |
-| 2 | 3.589364ms | 42.039µs | systemd-udevd |
-| 628 | 14.562208ms | 3.913035ms | 14.12.2026 09:10:16 - 14.12.2026 09:11:56 |
-| 7 | 3.751336ms | 125.822µs | 29.11.2026 22:24:53 - 29.11.2026 22:24:56 |
+| 3306 | 47.81887ms | 13.08064ms | _all |
+| 6 | 2.888809ms | 81.449µs | [exited/enabled] apparmor.service |
+| 2 | 2.63447ms | 19.102µs | [dead] apport-autoreport.service |
+| 2 | 2.360998ms | 32.908µs | [dead/not-found] apport.service |
+| 2 | 2.288008ms | 18.044µs | [dead] apt-daily.service |
+| 34 | 2.601474ms | 149.756µs | [running/enabled] auditd.service |
+| 7 | 2.288773ms | 83.925µs | [exited/enabled] blk-availability.service |
+| 15 | 2.425317ms | 174.399µs | [running/enabled] chrony.service |
+| 7 | 2.21703ms | 77.191µs | [exited/enabled] cloud-config.service |
+| 14 | 2.319744ms | 103.926µs | [exited/enabled] cloud-final.service |
+| 2 | 1.99468ms | 11.804µs | [dead] cloud-init-hotplugd.service |
+| 47 | 3.184194ms | 189.692µs | [exited/enabled] cloud-init-local.service |
+| 88 | 3.064218ms | 322.25µs | [exited/enabled] cloud-init.service |
+| 2 | 2.327437ms | 25.283µs | [dead/not-found] connman.service |
+| 2 | 2.023203ms | 13.459µs | [dead/not-found] console-screen.service |
+| 3 | 2.060228ms | 36.864µs | [exited/enabled] console-setup.service |
+| 101 | 3.567019ms | 586.579µs | [running/enabled] containerd.service |
+| 9 | 2.214683ms | 77.264µs | [running/enabled] cron.service |
+| 10 | 2.18391ms | 114.975µs | [running] dbus.service |
+| 2 | 2.170104ms | 48.075µs | [dead/not-found] display-manager.service |
+| 2 | 2.125719ms | 17.167µs | [dead] dm-event.service |
+| 3 | 2.319986ms | 63.377µs | [dead/enabled] dmesg.service |
+| 23 | 2.320819ms | 138.11µs | [running/enabled] docker.service |
+| 4 | 2.140312ms | 35.044µs | [dead] dpkg-db-backup.service |
+| 4 | 2.104932ms | 73.687µs | [dead] e2scrub_all.service |
+| 4 | 2.179817ms | 34.798µs | [dead/enabled] e2scrub_reap.service |
+| 2 | 2.015162ms | 15.223µs | [dead] emergency.service |
+| 5 | 2.262809ms | 84.943µs | [dead/enabled] ephemeral-disk-warning.service |
+| 2 | 2.086271ms | 16.031µs | [dead/not-found] fcoe.service |
+| 10 | 2.164137ms | 78.915µs | [exited/enabled] finalrd.service |
+| 2 | 2.025984ms | 15.484µs | [dead/not-found] firewalld.service |
+| 2 | 2.004736ms | 17.13µs | [dead] fstrim.service |
+| 2 | 2.015659ms | 28.688µs | [dead] getty-static.service |
+| 6 | 2.066274ms | 63.889µs | [running] getty@tty1.service |
+| 4 | 2.110679ms | 44.561µs | [dead/enabled] grub-common.service |
+| 4 | 2.166068ms | 34.568µs | [dead/enabled] grub-initrd-fallback.service |
+| 14 | 2.390569ms | 108.374µs | [running/enabled] haveged.service |
+| 81 | 3.292055ms | 913.307µs | [running/enabled] hosted-compute-agent.service |
+| 2 | 2.30042ms | 40.914µs | [dead/enabled] hv-fcopy-daemon.service |
+| 8 | 2.326794ms | 83.088µs | [running/enabled] hv-kvp-daemon.service |
+| 2 | 2.124606ms | 56.645µs | [dead/enabled] hv-vss-daemon.service |
+| 2 | 2.089132ms | 10.468µs | [dead/not-found] hv_kvp_daemon.service |
+| 2 | 1.980363ms | 15.438µs | [dead] initrd-cleanup.service |
+| 2 | 2.064775ms | 17.722µs | [dead] initrd-parse-etc.service |
+| 2 | 2.098892ms | 16.672µs | [dead] initrd-switch-root.service |
+| 2 | 2.058646ms | 16.021µs | [dead] initrd-udevadm-cleanup-db.service |
+| 2 | 2.068009ms | 16.192µs | [dead/not-found] iscsi-shutdown.service |
+| 2 | 2.022892ms | 16.86µs | [dead/disabled] iscsid.service |
+| 2 | 2.449693ms | 25.056µs | [dead/not-found] kbd.service |
+| 2 | 2.086946ms | 22.076µs | [exited/enabled] keyboard-setup.service |
+| 2 | 2.07653ms | 35.812µs | [exited] kmod-static-nodes.service |
+| 2 | 2.107889ms | 49.027µs | [dead] ldconfig.service |
+| 4 | 2.165031ms | 51.181µs | [dead] logrotate.service |
+| 2 | 2.063739ms | 16.662µs | [dead/not-found] lvm2-activation-early.service |
+| 2 | 2.056124ms | 13.698µs | [dead] lvm2-lvmpolld.service |
+| 6 | 2.230229ms | 69.253µs | [exited/enabled] lvm2-monitor.service |
+| 2 | 1.987381ms | 16.937µs | [dead] man-db.service |
+| 11 | 2.247105ms | 85.574µs | [running/enabled] ModemManager.service |
+| 3 | 2.068208ms | 52.507µs | [dead] modprobe@configfs.service |
+| 3 | 2.099712ms | 52.695µs | [dead] modprobe@dm_mod.service |
+| 3 | 2.016287ms | 51.851µs | [dead] modprobe@drm.service |
+| 3 | 2.136491ms | 27.255µs | [dead] modprobe@efi_pstore.service |
+| 3 | 2.0474ms | 29.109µs | [dead] modprobe@fuse.service |
+| 3 | 2.072525ms | 27.635µs | [dead] modprobe@loop.service |
+| 3 | 2.054236ms | 65.762µs | [dead] modprobe@nvme_fabrics.service |
+| 2 | 2.124511ms | 22.937µs | [dead] motd-news.service |
+| 10 | 2.164813ms | 96.356µs | [running/enabled] multipathd.service |
+| 4 | 2.202218ms | 75.298µs | [dead] netplan-ovs-cleanup.service |
+| 21 | 2.365565ms | 131.391µs | [running/enabled] networkd-dispatcher.service |
+| 2 | 1.978826ms | 13.526µs | [dead/not-found] networking.service |
+| 2 | 1.974414ms | 30.779µs | [dead/not-found] NetworkManager.service |
+| 2 | 2.036101ms | 17.003µs | [dead/not-found] ntp.service |
+| 2 | 2.095313ms | 28.926µs | [dead/not-found] ntpsec.service |
+| 2 | 2.042807ms | 30.44µs | [dead/enabled] nvmefc-boot-connections.service |
+| 4 | 2.080768ms | 73.511µs | [dead/enabled] nvmf-autoconnect.service |
+| 2 | 2.203511ms | 39.173µs | [dead/enabled] open-iscsi.service |
+| 2 | 2.061164ms | 32.445µs | [dead/enabled] open-vm-tools.service |
+| 2 | 1.993599ms | 19.449µs | [dead/not-found] openntpd.service |
+| 2 | 2.04746ms | 17.846µs | [dead/not-found] ovsdb-server.service |
+| 4 | 2.150965ms | 70.614µs | [running] packagekit.service |
+| 7 | 2.241259ms | 92.085µs | [running/enabled] php8.3-fpm.service |
+| 4 | 2.13943ms | 42.999µs | [dead] phpsessionclean.service |
+| 6 | 2.181868ms | 44.247µs | [exited] plymouth-quit-wait.service |
+| 6 | 2.154599ms | 53.766µs | [exited] plymouth-quit.service |
+| 3 | 2.209091ms | 64.441µs | [exited] plymouth-read-write.service |
+| 2 | 2.098814ms | 45.508µs | [dead] plymouth-start.service |
+| 2 | 2.050191ms | 17.313µs | [dead] plymouth-switch-root.service |
+| 4 | 2.073472ms | 35.657µs | [dead/enabled] podman-auto-update.service |
+| 4 | 2.086131ms | 48.474µs | [dead/enabled] podman-clean-transient.service |
+| 16 | 2.297ms | 147.55µs | [exited/enabled] podman-restart.service |
+| 11 | 2.28007ms | 83.825µs | [dead/enabled] podman.service |
+| 12 | 2.236091ms | 97.369µs | [running] polkit.service |
+| 2 | 2.121986ms | 43.913µs | [dead/enabled] pollinate.service |
+| 73 | 2.865526ms | 326.469µs | [exited/enabled] primer.service |
+| 2 | 2.033331ms | 18.001µs | [dead/not-found] rbdmap.service |
+| 2 | 1.970603ms | 23.026µs | [dead] rc-local.service |
+| 2 | 2.05464ms | 18.529µs | [dead] rescue.service |
+| 12 | 2.276961ms | 108.396µs | [running/enabled] rsyslog.service |
+| 1195 | 13.727098ms | 2.605113ms | [dead/enabled] secureboot-db.service |
+| 6 | 2.272012ms | 47.368µs | [running] serial-getty@ttyS0.service |
+| 3 | 2.039938ms | 43.944µs | [exited/enabled] setvtrgb.service |
+| 4 | 2.01563ms | 66.391µs | [exited/enabled] snapd.apparmor.service |
+| 2 | 2.11091ms | 32.121µs | [dead/enabled] snapd.autoimport.service |
+| 2 | 2.053829ms | 23.708µs | [dead/enabled] snapd.core-fixup.service |
+| 2 | 2.021034ms | 20.065µs | [dead] snapd.failure.service |
+| 2 | 2.084332ms | 32.725µs | [dead/enabled] snapd.recovery-chooser-trigger.service |
+| 6 | 2.101279ms | 85.153µs | [exited/enabled] snapd.seeded.service |
+| 22 | 2.346875ms | 169.182µs | [dead/enabled] snapd.service |
+| 2 | 2.030226ms | 9.283µs | [dead] snapd.snap-repair.service |
+| 2 | 2.134768ms | 64.219µs | [dead/enabled] snapd.system-shutdown.service |
+| 8 | 2.229045ms | 94.555µs | [exited] sphinxsearch.service |
+| 5 | 2.066096ms | 50.027µs | [dead/disabled] ssh.service |
+| 2 | 1.984869ms | 7.689µs | [dead/not-found] sshd-keygen.service |
+| 2 | 2.012475ms | 15.142µs | [dead/not-found] sshd.service |
+| 2 | 2.149914ms | 34.019µs | [dead/enabled] ssl-cert.service |
+| 4 | 2.089158ms | 34.607µs | [dead] sysstat-collect.service |
+| 2 | 2.076315ms | 17.179µs | [dead] sysstat-summary.service |
+| 6 | 2.124275ms | 54.977µs | [exited/enabled] sysstat.service |
+| 2 | 1.986995ms | 25.261µs | [dead] systemd-ask-password-console.service |
+| 2 | 1.998287ms | 18.754µs | [dead] systemd-ask-password-plymouth.service |
+| 2 | 2.012008ms | 23.253µs | [dead] systemd-ask-password-wall.service |
+| 2 | 2.018218ms | 21.634µs | [dead] systemd-battery-check.service |
+| 7 | 2.127043ms | 61.847µs | [exited] systemd-binfmt.service |
+| 2 | 2.03277ms | 18.82µs | [dead] systemd-bsod.service |
+| 2 | 2.062897ms | 42.925µs | [dead] systemd-firstboot.service |
+| 6 | 2.119751ms | 76.789µs | [exited] systemd-fsck-root.service |
+| 7 | 2.135368ms | 71.448µs | [exited] systemd-fsck@dev-disk-by\x2dlabel-BOOT.service |
+| 8 | 2.095593ms | 65.979µs | [exited] systemd-fsck@dev-disk-by\x2duuid-6D14\x2d7413.service |
+| 3 | 2.070117ms | 45.354µs | [dead] systemd-fsck@dev-disk-cloud-azure_resource\x2dpart1.service |
+| 3 | 2.084586ms | 47.742µs | [dead] systemd-fsckd.service |
+| 2 | 2.037864ms | 28.166µs | [dead] systemd-hibernate-resume.service |
+| 2 | 2.030718ms | 26.887µs | [dead] systemd-hibernate.service |
+| 2 | 2.084702ms | 28.252µs | [dead] systemd-hwdb-update.service |
+| 2 | 2.091975ms | 13.028µs | [dead] systemd-hybrid-sleep.service |
+| 2 | 2.111663ms | 11.616µs | [dead] systemd-initctl.service |
+| 2 | 2.129347ms | 24.116µs | [dead] systemd-journal-catalog-update.service |
+| 3 | 2.044999ms | 31.459µs | [exited] systemd-journal-flush.service |
+| 14 | 2.231464ms | 71.574µs | [running] systemd-journald.service |
+| 12 | 2.140036ms | 81.054µs | [running] systemd-logind.service |
+| 2 | 2.011261ms | 28.734µs | [dead] systemd-machine-id-commit.service |
+| 8 | 2.084667ms | 54.885µs | [exited] systemd-modules-load.service |
+| 6 | 2.215878ms | 61.112µs | [exited/enabled] systemd-networkd-wait-online.service |
+| 42 | 2.665752ms | 415.127µs | [running/enabled] systemd-networkd.service |
+| 2 | 2.052576ms | 25.381µs | [dead/not-found] systemd-oomd.service |
+| 2 | 1.974361ms | 25.718µs | [dead] systemd-pcrmachine.service |
+| 2 | 1.969858ms | 40.12µs | [dead] systemd-pcrphase-initrd.service |
+| 2 | 2.10015ms | 43.254µs | [dead] systemd-pcrphase-sysinit.service |
+| 2 | 2.190538ms | 44.105µs | [dead] systemd-pcrphase.service |
+| 2 | 2.030216ms | 42.674µs | [dead/enabled] systemd-pstore.service |
+| 2 | 2.02523ms | 24.224µs | [dead] systemd-quotacheck.service |
+| 7 | 2.099815ms | 72.795µs | [exited] systemd-random-seed.service |
+| 6 | 2.077272ms | 49.16µs | [exited] systemd-remount-fs.service |
+| 2 | 2.027516ms | 44.968µs | [dead] systemd-repart.service |
+| 18 | 2.350038ms | 134.934µs | [running/enabled] systemd-resolved.service |
+| 2 | 2.135547ms | 13.994µs | [dead] systemd-rfkill.service |
+| 2 | 2.04353ms | 14.137µs | [dead] systemd-soft-reboot.service |
+| 2 | 2.070972ms | 24.633µs | [dead] systemd-suspend-then-hibernate.service |
+| 2 | 2.045491ms | 18.31µs | [dead] systemd-suspend.service |
+| 6 | 2.156576ms | 54.566µs | [exited] systemd-sysctl.service |
+| 2 | 1.977164ms | 12.686µs | [dead/disabled] systemd-sysext.service |
+| 2 | 2.034431ms | 44.24µs | [dead] systemd-sysusers.service |
+| 2 | 2.046979ms | 17.863µs | [dead] systemd-tmpfiles-clean.service |
+| 6 | 2.087122ms | 86.662µs | [exited] systemd-tmpfiles-setup-dev-early.service |
+| 6 | 2.124515ms | 59.067µs | [exited] systemd-tmpfiles-setup-dev.service |
+| 15 | 2.260245ms | 90.548µs | [exited] systemd-tmpfiles-setup.service |
+| 2 | 2.030678ms | 16.278µs | [dead] systemd-tpm2-setup-early.service |
+| 2 | 2.030415ms | 25.258µs | [dead] systemd-tpm2-setup.service |
+| 2 | 1.945722ms | 13.523µs | [dead] systemd-udev-settle.service |
+| 2 | 1.959987ms | 19.913µs | [exited] systemd-udev-trigger.service |
+| 21 | 2.202305ms | 162.453µs | [running] systemd-udevd.service |
+| 2 | 2.045683ms | 21.563µs | [dead] systemd-update-done.service |
+| 4 | 2.024052ms | 37.273µs | [dead] systemd-update-utmp-runlevel.service |
+| 7 | 2.05371ms | 157.064µs | [exited] systemd-update-utmp.service |
+| 7 | 2.197608ms | 83.928µs | [exited] systemd-user-sessions.service |
+| 2 | 1.997013ms | 14.121µs | [dead/not-found] systemd-vconsole-setup.service |
+| 2 | 1.986415ms | 15.117µs | [dead] tpm-udev.service |
+| 2 | 1.967209ms | 13.461µs | [dead/not-found] ua-auto-attach.service |
+| 2 | 1.934867ms | 28.138µs | [dead/enabled] ua-reboot-cmds.service |
+| 2 | 1.947937ms | 29.942µs | [dead] ua-timer.service |
+| 2 | 2.020876ms | 19.357µs | [dead/not-found] ubuntu-advantage-cloud-id-shim.service |
+| 7 | 2.071233ms | 105.562µs | [dead/enabled] ubuntu-advantage.service |
+| 10 | 2.21529ms | 53.197µs | [running/enabled] udisks2.service |
+| 3 | 2.061111ms | 41.373µs | [exited/enabled] ufw.service |
+| 2 | 2.007066ms | 22.796µs | [dead] update-notifier-download.service |
+| 2 | 2.059714ms | 18.549µs | [dead] update-notifier-motd.service |
+| 7 | 2.12913ms | 77.938µs | [exited] user-runtime-dir@1001.service |
+| 50 | 2.818747ms | 334.326µs | [running] user@1001.service |
+| 2 | 1.988284ms | 16.884µs | [dead] uuidd.service |
+| 2 | 2.056024ms | 64.648µs | [dead/enabled] vgauth.service |
+| 20 | 2.201451ms | 167.954µs | [exited/enabled] walinuxagent-network-setup.service |
+| 169 | 3.826135ms | 995.589µs | [running/enabled] walinuxagent.service |
+| 2 | 2.202773ms | 16.464µs | [dead/not-found] zfs-mount.service |
+| 2 | 1.92083ms | 15.761µs | [dead/disabled] apache-htcacheclean.service |
+| 2 | 2.103412ms | 24.247µs | [dead/disabled] apache-htcacheclean@.service |
+| 2 | 2.001435ms | 27.496µs | [dead/disabled] apache2.service |
+| 2 | 2.050377ms | 36.647µs | [dead/disabled] apache2@.service |
+| 2 | 1.979412ms | 33.186µs | [dead/disabled] chrony-wait.service |
+| 2 | 2.042244ms | 12.872µs | [dead/disabled] console-getty.service |
+| 2 | 1.967959ms | 12.517µs | [dead/disabled] debug-shell.service |
+| 2 | 1.956861ms | 16.912µs | [dead/enabled] getty@.service |
+| 2 | 1.981763ms | 23.296µs | [dead/disabled] intel-sgx-load-module.service |
+| 2 | 2.057241ms | 16.26µs | [dead/disabled] mysql.service |
+| 2 | 2.023582ms | 15.74µs | [dead/disabled] nftables.service |
+| 2 | 2.018232ms | 17.196µs | [dead/disabled] nginx.service |
+| 2 | 1.961998ms | 18.714µs | [dead/disabled] pg_receivewal@.service |
+| 2 | 1.997146ms | 10.965µs | [dead/disabled] podman-kube@.service |
+| 2 | 1.904479ms | 16.68µs | [dead/disabled] postgresql.service |
+| 2 | 1.940931ms | 16.757µs | [dead/disabled] rsync.service |
+| 2 | 2.013832ms | 26.806µs | [dead/disabled] session-manager-plugin.service |
+| 2 | 2.00606ms | 15.783µs | [dead/disabled] systemd-boot-check-no-failures.service |
+| 2 | 1.988362ms | 16.473µs | [dead/disabled] systemd-confext.service |
+| 2 | 2.021372ms | 16.95µs | [dead/disabled] systemd-network-generator.service |
+| 2 | 2.024451ms | 9.986µs | [dead/disabled] systemd-networkd-wait-online@.service |
+| 2 | 2.000936ms | 16.717µs | [dead/disabled] systemd-pcrlock-file-system.service |
+| 2 | 1.910569ms | 11.231µs | [dead/disabled] systemd-pcrlock-firmware-code.service |
+| 2 | 1.884755ms | 8.054µs | [dead/disabled] systemd-pcrlock-firmware-config.service |
+| 2 | 1.93143ms | 20.029µs | [dead/disabled] systemd-pcrlock-machine-id.service |
+| 2 | 2.013753ms | 20.704µs | [dead/disabled] systemd-pcrlock-make-policy.service |
+| 2 | 2.070218ms | 15.429µs | [dead/disabled] systemd-pcrlock-secureboot-authority.service |
+| 2 | 1.927629ms | 16.435µs | [dead/disabled] systemd-pcrlock-secureboot-policy.service |
+| 2 | 2.028952ms | 16.041µs | [dead/disabled] systemd-time-wait-sync.service |
+| 3162 | 33.368119ms | 11.268511ms | _all |
+| 2 | 2.861203ms | 29.293µs | [dead/disabled] apache-htcacheclean.service |
+| 2 | 2.557444ms | 33.57µs | [dead/disabled] apache-htcacheclean@.service |
+| 2 | 2.335834ms | 27.023µs | [dead/disabled] apache2.service |
+| 2 | 2.4214ms | 24.197µs | [dead/disabled] apache2@.service |
+| 2 | 2.243332ms | 15.523µs | [dead/enabled] apparmor.service |
+| 2 | 2.072224ms | 23.365µs | [dead/enabled] auditd.service |
+| 2 | 2.076943ms | 13.483µs | [dead/enabled] blk-availability.service |
+| 2 | 2.085278ms | 11.444µs | [dead/disabled] chrony-wait.service |
+| 2 | 2.174939ms | 17.151µs | [dead/enabled] chrony.service |
+| 2 | 2.062178ms | 33.906µs | [dead/enabled] cloud-config.service |
+| 2 | 2.064295ms | 20.442µs | [dead/enabled] cloud-final.service |
+| 2 | 2.054947ms | 16.771µs | [dead/enabled] cloud-init-local.service |
+| 2 | 2.049566ms | 14.43µs | [dead/enabled] cloud-init.service |
+| 2 | 2.095711ms | 29.865µs | [dead/disabled] console-getty.service |
+| 2 | 2.120951ms | 26.318µs | [dead/enabled] console-setup.service |
+| 2 | 2.016944ms | 17.347µs | [dead/enabled] containerd.service |
+| 2 | 2.002552ms | 14.679µs | [dead/enabled] cron.service |
+| 2 | 1.960458ms | 12.211µs | [dead/disabled] debug-shell.service |
+| 2 | 1.966482ms | 20.227µs | [dead/enabled] dmesg.service |
+| 2 | 2.02123ms | 21.353µs | [dead/enabled] docker.service |
+| 2 | 2.060077ms | 11.126µs | [dead/enabled] e2scrub_reap.service |
+| 2 | 1.923322ms | 8.477µs | [dead/enabled] ephemeral-disk-warning.service |
+| 2 | 1.935197ms | 14.887µs | [dead/enabled] finalrd.service |
+| 2 | 2.010199ms | 21.352µs | [dead/enabled] getty@.service |
+| 2 | 1.982414ms | 16.809µs | [dead/enabled] grub-common.service |
+| 2 | 2.05637ms | 17.253µs | [dead/enabled] grub-initrd-fallback.service |
+| 2 | 2.050225ms | 22.593µs | [dead/enabled] haveged.service |
+| 2 | 2.00747ms | 24.846µs | [dead/enabled] hosted-compute-agent.service |
+| 2 | 2.007435ms | 16.708µs | [dead/enabled] hv-fcopy-daemon.service |
+| 2 | 1.994815ms | 13.216µs | [dead/enabled] hv-kvp-daemon.service |
+| 2 | 1.963727ms | 29.193µs | [dead/enabled] hv-vss-daemon.service |
+| 2 | 2.032751ms | 22.781µs | [dead/disabled] intel-sgx-load-module.service |
+| 2 | 2.016805ms | 12.683µs | [dead/disabled] iscsid.service |
+| 2 | 1.96594ms | 13.822µs | [dead/enabled] keyboard-setup.service |
+| 2 | 2.040007ms | 20.441µs | [dead/enabled] lvm2-monitor.service |
+| 2 | 1.957336ms | 10.655µs | [dead/enabled] ModemManager.service |
+| 2 | 1.923747ms | 11.108µs | [dead/enabled] multipathd.service |
+| 2 | 1.909682ms | 14.061µs | [dead/disabled] mysql.service |
+| 2 | 2.033834ms | 18.473µs | [dead/enabled] networkd-dispatcher.service |
+| 2 | 2.030309ms | 17.07µs | [dead/disabled] nftables.service |
+| 2 | 2.021929ms | 13.704µs | [dead/disabled] nginx.service |
+| 2 | 1.98806ms | 13.622µs | [dead/enabled] nvmefc-boot-connections.service |
+| 2 | 1.92563ms | 13.032µs | [dead/enabled] nvmf-autoconnect.service |
+| 2 | 1.965817ms | 29.945µs | [dead/enabled] open-iscsi.service |
+| 2 | 2.020638ms | 16.548µs | [dead/enabled] open-vm-tools.service |
+| 2 | 1.930575ms | 20.259µs | [dead/disabled] pg_receivewal@.service |
+| 2 | 1.933212ms | 18.932µs | [dead/enabled] php8.3-fpm.service |
+| 2 | 2.04027ms | 20.928µs | [dead/enabled] podman-auto-update.service |
+| 2 | 1.962807ms | 14.757µs | [dead/enabled] podman-clean-transient.service |
+| 2 | 1.994879ms | 13.129µs | [dead/disabled] podman-kube@.service |
+| 2 | 1.95007ms | 16.149µs | [dead/enabled] podman-restart.service |
+| 2 | 1.962411ms | 15.045µs | [dead/enabled] podman.service |
+| 2 | 1.919437ms | 29.353µs | [dead/enabled] pollinate.service |
+| 2 | 2.03473ms | 18.899µs | [dead/disabled] postgresql.service |
+| 2 | 2.054237ms | 55.144µs | [dead/enabled] primer.service |
+| 2 | 1.969735ms | 20.767µs | [dead/disabled] rsync.service |
+| 2 | 1.930801ms | 13.144µs | [dead/enabled] rsyslog.service |
+| 2 | 1.974302ms | 13.899µs | [dead/enabled] secureboot-db.service |
+| 2 | 1.995872ms | 25.63µs | [dead/disabled] session-manager-plugin.service |
+| 2 | 1.999736ms | 24.403µs | [dead/enabled] setvtrgb.service |
+| 2 | 1.989039ms | 29.351µs | [dead/enabled] snapd.apparmor.service |
+| 2 | 2.009318ms | 16.877µs | [dead/enabled] snapd.autoimport.service |
+| 2 | 1.923789ms | 27.734µs | [dead/enabled] snapd.core-fixup.service |
+| 2 | 2.029682ms | 19.477µs | [dead/enabled] snapd.recovery-chooser-trigger.service |
+| 2 | 1.981642ms | 14.876µs | [dead/enabled] snapd.seeded.service |
+| 2 | 1.891271ms | 12.474µs | [dead/enabled] snapd.service |
+| 2 | 1.865243ms | 12.251µs | [dead/enabled] snapd.system-shutdown.service |
+| 2 | 1.88753ms | 17.112µs | [dead/disabled] ssh.service |
+| 2 | 1.984191ms | 27.702µs | [dead/enabled] ssl-cert.service |
+| 2 | 1.976715ms | 24.491µs | [dead/enabled] sysstat.service |
+| 2 | 1.986965ms | 18.22µs | [dead/disabled] systemd-boot-check-no-failures.service |
+| 2 | 1.942215ms | 24.316µs | [dead/disabled] systemd-confext.service |
+| 2 | 1.965596ms | 14.082µs | [dead/disabled] systemd-network-generator.service |
+| 2 | 2.641505ms | 12.861µs | [dead/enabled] systemd-networkd-wait-online.service |
+| 2 | 1.888459ms | 10.819µs | [dead/disabled] systemd-networkd-wait-online@.service |
+| 2 | 1.901272ms | 11.351µs | [dead/enabled] systemd-networkd.service |
+| 2 | 1.897846ms | 18.175µs | [dead/disabled] systemd-pcrlock-file-system.service |
+| 2 | 2.000208ms | 23.59µs | [dead/disabled] systemd-pcrlock-firmware-code.service |
+| 2 | 1.967943ms | 23.936µs | [dead/disabled] systemd-pcrlock-firmware-config.service |
+| 2 | 1.966478ms | 30.18µs | [dead/disabled] systemd-pcrlock-machine-id.service |
+| 2 | 1.97396ms | 19.621µs | [dead/disabled] systemd-pcrlock-make-policy.service |
+| 2 | 1.90938ms | 13.237µs | [dead/disabled] systemd-pcrlock-secureboot-authority.service |
+| 2 | 1.881335ms | 9.313µs | [dead/disabled] systemd-pcrlock-secureboot-policy.service |
+| 2 | 1.886699ms | 23.671µs | [dead/enabled] systemd-pstore.service |
+| 2 | 2.012381ms | 13.824µs | [dead/enabled] systemd-resolved.service |
+| 2 | 1.9428ms | 15.798µs | [dead/disabled] systemd-sysext.service |
+| 2 | 1.970901ms | 15.444µs | [dead/disabled] systemd-time-wait-sync.service |
+| 2 | 1.957592ms | 13.899µs | [dead/enabled] ua-reboot-cmds.service |
+| 2 | 1.991596ms | 21.319µs | [dead/enabled] ubuntu-advantage.service |
+| 2 | 1.921432ms | 13.01µs | [dead/enabled] udisks2.service |
+| 2 | 1.959358ms | 11.303µs | [dead/enabled] ufw.service |
+| 2 | 1.937358ms | 30.156µs | [dead/enabled] vgauth.service |
+| 2 | 2.042194ms | 17.358µs | [dead/enabled] walinuxagent-network-setup.service |
+| 2 | 1.931754ms | 31.003µs | [dead/enabled] walinuxagent.service |
+| 2 | 2.009629ms | 29.775µs | (cron) |
+| 2 | 2.099089ms | 63.909µs | (haveged) |
+| 3 | 2.076659ms | 36.45µs | (sd-pam) |
+| 2 | 2.060988ms | 39.838µs | (systemd) |
+| 17 | 2.166989ms | 163.871µs | (udev-worker) |
+| 3 | 2.111293ms | 32.219µs | KVP |
+| 6 | 2.144947ms | 75.434µs | ModemManager |
+| 2 | 2.0667ms | 23.629µs | PackageKit |
+| 3306 | 48.513959ms | 11.721102ms | _all |
+| 4 | 2.3208ms | 70.793µs | apparmor.systemd |
+| 3 | 2.262776ms | 44.584µs | auditd |
+| 30 | 2.303518ms | 104.729µs | augenrules |
+| 2 | 2.084389ms | 17.495µs | blkdeactivate |
+| 10 | 2.243445ms | 73.517µs | chronyd |
+| 92 | 2.924207ms | 387.679µs | cloud-init |
+| 95 | 3.037537ms | 792.337µs | containerd |
+| 3 | 2.400149ms | 47.186µs | cron |
+| 8 | 2.048276ms | 72.858µs | dbus-daemon |
+| 41 | 2.34822ms | 208.044µs | dhcpcd |
+| 18 | 2.095704ms | 125.068µs | dockerd |
+| 3 | 2.131535ms | 25.047µs | finalrd |
+| 9 | 2.124353ms | 77.885µs | haveged |
+| 52 | 2.713273ms | 653.228µs | hosted-compute-agent |
+| 568 | 7.054578ms | 1.42111ms | kernel |
+| 3 | 2.05423ms | 50.544µs | mount |
+| 2 | 2.19468ms | 43.539µs | multipath |
+| 5 | 2.171845ms | 63.842µs | multipathd |
+| 7 | 2.124731ms | 106.185µs | networkd-dispatcher |
+| 2 | 2.028214ms | 21.065µs | passwd |
+| 14 | 2.167502ms | 116.795µs | podman |
+| 6 | 2.086683ms | 70.754µs | polkitd |
+| 44 | 2.5147ms | 280.52µs | primer |
+| 185 | 4.047783ms | 1.156157ms | python3 |
+| 7 | 2.108438ms | 56.83µs | rsyslogd |
+| 1192 | 12.647453ms | 2.709532ms | sbkeysync |
+| 3 | 2.110975ms | 47.872µs | sh |
+| 19 | 2.157818ms | 157.708µs | snapd |
+| 2 | 2.116734ms | 43.628µs | snapd-apparmor |
+| 2 | 2.06331ms | 31.454µs | sphinxsearch |
+| 3 | 2.026813ms | 60.943µs | sshd |
+| 58 | 2.606489ms | 593.791µs | sudo |
+| 745 | 12.792339ms | 2.518548ms | systemd |
+| 5 | 2.054393ms | 94.549µs | systemd-fsck |
+| 11 | 2.16982ms | 84.214µs | systemd-fstab-generator |
+| 14 | 2.193601ms | 94.623µs | systemd-journald |
+| 7 | 2.040164ms | 67.205µs | systemd-logind |
+| 4 | 2.105603ms | 36.929µs | systemd-modules-load |
+| 37 | 2.45078ms | 184.39µs | systemd-networkd |
+| 6 | 2.152681ms | 73.162µs | systemd-resolved |
+| 3 | 1.989365ms | 27.39µs | systemd-shutdown |
+| 2 | 1.982247ms | 19.106µs | systemd-tmpfiles |
+| 2 | 1.97085ms | 21.624µs | systemd-udevd |
+| 640 | 6.97536ms | 2.234341ms | 15.12.2026 08:49:50 - 15.12.2026 08:50:53 |
+| 7 | 2.198503ms | 83.557µs | 29.11.2026 22:24:53 - 29.11.2026 22:24:56 |
 ## Audit rules
 | Lines | Read | Color | Rules keys   |
 |-------|------|-------|--------------|
-| 5 | 1.533782ms | 109.082µs | ssh |
-| 8 | 1.540723ms | 119.593µs | passwd |
+| 5 | 962.046µs | 54.882µs | ssh |
+| 8 | 849.605µs | 98.361µs | passwd |
 ## Container logs
 | Lines | Read | Color | Container Name |
 |-------|------|-------|----------------|
-| 14 | 15.717813ms | 79.007µs | lazyjournal |
-| 217 | 18.168514ms | 526.855µs | pinguem |
+| 14 | 11.112737ms | 259.445µs | lazyjournal |
+| 217 | 11.867218ms | 307.085µs | pinguem |
 # 🍏 macOS
 Log reading and coloring performance results when testing on macOS.
 ## Unix file logs
 | Lines | Read | Color | Path |
 |-------|------|-------|------|
-| 10001 | 5.061875ms | 39.052583ms | /var/log/com.apple.xpc.launchd/launchd.log |
-| 343 | 1.042583ms | 2.514125ms | /var/log/wifi.log |
-| 52 | 9.503875ms | 477.584µs | /var/log/DiagnosticMessages/2026.12.14.asl |
-| 1290 | 1.664584ms | 3.204584ms | /var/log/anka.log |
-| 423 | 1.055958ms | 707.208µs | /var/log/system.log |
-| 10001 | 8.779083ms | 80.99625ms | /var/log/install.log |
-| 10 | 10.422417ms | 329.916µs | /var/log/powermanagement/2026.12.14.asl |
-| 43 | 6.930541ms | 406.417µs | /var/log/asl/2026.12.14.G80.asl |
-| 2005 | 1.626042ms | 4.605333ms | /var/log/fsck_apfs.log |
-| 32 | 7.730625ms | 369.833µs | /var/log/asl/BB.2027.12.31.G80.asl |
-| 10001 | 9.069292ms | 38.321084ms | /var/log/com.apple.xpc.launchd/launchd.log.1 |
-| 47 | 736.125µs | 369.917µs | /var/log/shutdown_monitor.log |
-| 326 | 13.863125ms | 1.826667ms | /var/log/DiagnosticMessages/2026.12.07.asl |
-| 22 | 9.999416ms | 293.125µs | /var/log/powermanagement/2026.12.07.asl |
-| 108 | 7.459917ms | 707.917µs | /var/log/asl/2026.12.07.G80.asl |
-| 448 | 2.29275ms | 953.208µs | /var/log/fsck_hfs.log |
-| 241 | 574.5µs | 812.375µs | /var/log/asl/Logs/aslmanager.20261207T050412+00 |
-| 4367 | 3.63575ms | 25.585666ms | /var/log/com.apple.xpc.launchd/launchd.log.2 |
-| 240 | 526.375µs | 870.25µs | /var/log/asl/Logs/aslmanager.20261207T035317+00 |
-| 133 | 11.428ms | 594.958µs | /var/log/DiagnosticMessages/2026.12.06.asl |
-| 240 | 544.459µs | 544.292µs | /var/log/asl/Logs/aslmanager.20261207T034727+00 |
-| 14 | 6.411375ms | 303.709µs | /var/log/powermanagement/2026.12.06.asl |
-| 41 | 4.677083ms | 427.375µs | /var/log/asl/2026.12.06.G80.asl |
-| 178 | 8.347209ms | 885.084µs | /var/log/DiagnosticMessages/2026.12.01.asl |
-| 201 | 5.887875ms | 1.028542ms | /var/log/asl/2026.12.01.G80.asl |
-| 70 | 8.466667ms | 568µs | /var/log/powermanagement/2026.12.01.asl |
+| 10001 | 4.795958ms | 33.387625ms | /var/log/com.apple.xpc.launchd/launchd.log |
+| 54 | 8.126375ms | 415.334µs | /var/log/DiagnosticMessages/2026.12.15.asl |
+| 343 | 1.186458ms | 1.792166ms | /var/log/wifi.log |
+| 1291 | 1.554875ms | 2.218709ms | /var/log/anka.log |
+| 43 | 4.332541ms | 382.375µs | /var/log/asl/2026.12.15.G80.asl |
+| 423 | 872.542µs | 1.980292ms | /var/log/system.log |
+| 267 | 682.917µs | 1.031375ms | /var/log/fsck_apfs_error.log |
+| 2005 | 1.579958ms | 5.279958ms | /var/log/fsck_apfs.log |
+| 10001 | 8.421125ms | 54.230875ms | /var/log/install.log |
+| 10 | 4.949ms | 149.416µs | /var/log/powermanagement/2026.12.15.asl |
+| 32 | 6.127209ms | 295.959µs | /var/log/asl/BB.2027.12.31.G80.asl |
+| 10001 | 6.900166ms | 36.652ms | /var/log/com.apple.xpc.launchd/launchd.log.1 |
+| 326 | 11.13275ms | 1.821666ms | /var/log/DiagnosticMessages/2026.12.07.asl |
+| 47 | 459.791µs | 332.375µs | /var/log/shutdown_monitor.log |
+| 22 | 5.84225ms | 296.125µs | /var/log/powermanagement/2026.12.07.asl |
+| 108 | 5.527625ms | 719.125µs | /var/log/asl/2026.12.07.G80.asl |
+| 448 | 525.667µs | 907.625µs | /var/log/fsck_hfs.log |
+| 241 | 636.209µs | 800.292µs | /var/log/asl/Logs/aslmanager.20261207T050412+00 |
+| 4367 | 2.861417ms | 19.561209ms | /var/log/com.apple.xpc.launchd/launchd.log.2 |
+| 240 | 551.5µs | 577.625µs | /var/log/asl/Logs/aslmanager.20261207T035317+00 |
+| 133 | 8.755833ms | 1.322833ms | /var/log/DiagnosticMessages/2026.12.06.asl |
+| 240 | 489.333µs | 827.834µs | /var/log/asl/Logs/aslmanager.20261207T034727+00 |
+| 14 | 4.8965ms | 152.458µs | /var/log/powermanagement/2026.12.06.asl |
+| 41 | 5.57575ms | 325.875µs | /var/log/asl/2026.12.06.G80.asl |
+| 201 | 5.186458ms | 903.708µs | /var/log/asl/2026.12.01.G80.asl |
+| 70 | 8.879708ms | 1.303ms | /var/log/powermanagement/2026.12.01.asl |
+| 178 | 8.078208ms | 751.167µs | /var/log/DiagnosticMessages/2026.12.01.asl |
 # 🪟 Windows
 Log reading and coloring performance results when testing on Windows.
 ## Windows file logs
@@ -1331,122 +1337,120 @@ Log reading and coloring performance results when testing on Windows.
 ## Windows Event Logs
 | Lines | Read | Color | Event Name |
 |-------|------|-------|------------|
-| 238786 | 1.2507147s | 244.7757ms | Security (20583) |
-| 10000 | 1.1092015s | 41.2176ms | SystemDataArchiver Diagnostic (18055) |
-| 7030 | 312.0095ms | 10.0428ms | User Profile Service Operational (4222) |
-| 82470 | 1.6149366s | 98.9036ms | Windows PowerShell (3949) |
-| 11146 | 210.3068ms | 17.7194ms | Kernel-IO Operational (2484) |
-| 2312 | 208.1199ms | 22.2919ms | Diagnosis-PCW Operational (2312) |
-| 1999 | 186.0772ms | 10.0865ms | ServerManager-MultiMachine Operational (1999) |
-| 1998 | 211.8477ms | 10.093ms | Shell-Core AppDefaults (1998) |
-| 1955 | 194.9034ms | 9.5229ms | CloudStore Operational (1955) |
-| 2659 | 251.9996ms | 10.098ms | AppXDeploymentServer Operational (1775) |
-| 1625 | 144.2086ms | 3.0292ms | Microsoft-WindowsAzure-Diagnostics Heartbeat (1624) |
-| 1595 | 174.6841ms | 12.7158ms | WinRM Operational (1595) |
-| 1467 | 133.2515ms | 10.0902ms | Microsoft-WindowsAzure-Diagnostics GuestAgent (1467) |
-| 5531 | 125.1886ms | 6.0966ms | Hyper-V-VmSwitch-Operational (1411) |
-| 107799 | 1.4470056s | 155.241ms | PowerShell Operational (1022) |
-| 1315 | 294.189ms | 3.0416ms | System (887) |
-| 735 | 60.6323ms | 7.5598ms | Shell-Core Operational (735) |
-| 698 | 120.7396ms | 10.1759ms | VHDMP-Operational (698) |
-| 752 | 80.9451ms | 2.0217ms | WMI-Activity Operational (518) |
-| 110616 | 850.5863ms | 138.0255ms | PowerShellCore Operational (483) |
-| 451 | 35.4102ms | 0s | StateRepository Operational (451) |
-| 6722 | 82.5856ms | 13.5408ms | Windows Firewall With Advanced Security Firewall (435) |
-| 1431 | 58.1297ms | 0s | Windows Defender Operational (426) |
-| 509 | 70.829ms | 0s | GroupPolicy Operational (419) |
-| 385 | 40.3754ms | 0s | Hyper-V-VMMS-Operational (385) |
-| 7948 | 91.7991ms | 11.1194ms | Ntfs Operational (314) |
-| 304 | 38.5211ms | 0s | Winlogon Operational (304) |
-| 8643 | 70.6325ms | 5.5816ms | NTLM Operational (297) |
-| 2080 | 24.7434ms | 10.0983ms | VolumeSnapshot-Driver Operational (260) |
-| 2218 | 30.2626ms | 0s | Kernel-PnP Configuration (238) |
-| 1188 | 61.1196ms | 8.5776ms | Storage-Storport Operational (230) |
-| 227 | 30.3182ms | 0s | AppModel-Runtime Admin (227) |
-| 225 | 24.6849ms | 5.6093ms | AppReadiness Admin (225) |
-| 366 | 41.7302ms | 7.5976ms | LiveId Operational (209) |
-| 209 | 42.8712ms | 882.2µs | ServerManager-DeploymentProvider Operational (209) |
-| 201 | 29.8483ms | 0s | TerminalServices-RemoteConnectionManager Operational (201) |
-| 2170 | 44.5455ms | 8.432ms | Kernel-Cache Operational (189) |
-| 3972 | 39.7571ms | 7.5271ms | Time-Service Operational (183) |
-| 179 | 28.3871ms | 732.5µs | DeviceSetupManager Admin (179) |
-| 1340 | 21.0099ms | 2.933ms | Crypto-NCrypt Operational (161) |
-| 899 | 28.6428ms | 10.6151ms | NetworkProfile Operational (159) |
-| 336 | 89.3603ms | 2.9692ms | Application (148) |
-| 963 | 34.3986ms | 3.5226ms | SmbClient Connectivity (143) |
-| 185 | 58.946ms | 3.4626ms | Hyper-V-VMMS-Admin (140) |
-| 326 | 37.8424ms | 1.438ms | Wcmsvc Operational (121) |
-| 118 | 20.1987ms | 2.0194ms | PushNotification-Platform Operational (118) |
-| 112 | 10.8255ms | 1.783ms | Diagnosis-PLA Operational (112) |
-| 155 | 9.6671ms | 1.2682ms | TerminalServices-LocalSessionManager Operational (107) |
-| 500 | 14.0931ms | 3.1743ms | Kernel-Boot Operational (100) |
-| 100 | 15.6799ms | 7.0175ms | ServerManager-MgmtProvider Operational (100) |
-| 114 | 15.6733ms | 0s | ShellCommon-StartLayoutPopulation Operational (98) |
-| 410 | 17.6916ms | 0s | Crypto-DPAPI Operational (89) |
-| 88 | 10.0728ms | 0s | RemoteDesktopServices-RdpCoreTS Operational (88) |
-| 88 | 10.064ms | 0s | UniversalTelemetryClient Operational (88) |
-| 72 | 20.2457ms | 0s | CAPI2 Operational (72) |
-| 631 | 10.0991ms | 0s | SMBServer Operational (70) |
-| 156 | 11.1023ms | 0s | Host-Network-Service-Admin (69) |
-| 63 | 9.0941ms | 0s | Known Folders API Service (63) |
-| 93 | 10.0833ms | 0s | Microsoft-Client-Licensing-Platform Admin (61) |
-| 89 | 48.313ms | 558.8µs | Kernel-WHEA Operational (61) |
-| 53 | 5.6948ms | 0s | Privacy-Auditing Operational (53) |
-| 52 | 5.5866ms | 0s | AppxPackaging Operational (52) |
-| 52 | 30.2663ms | 0s | Partition Diagnostic (52) |
-| 148 | 22.5416ms | 1.2126ms | StorageManagement Operational (48) |
-| 42 | 7.1164ms | 616.5µs | CodeIntegrity Operational (42) |
-| 76 | 4.5933ms | 1.0735ms | Kernel-PnP Device Management (38) |
-| 38 | 23.2105ms | 621.4µs | TaskScheduler Maintenance (38) |
-| 198 | 5.1325ms | 759.3µs | StorageSpaces-Driver Operational (33) |
-| 33 | 5.1347ms | 0s | WindowsUpdateClient Operational (33) |
-| 28 | 4.2005ms | 0s | Hyper-V-Guest-Drivers Admin (28) |
-| 26 | 8.8743ms | 0s | NCSI Operational (26) |
-| 26 | 8.1519ms | 0s | WebAuthN Operational (26) |
-| 25 | 3.3482ms | 551.4µs | Microsoft-WindowsAzure-Status Plugins (25) |
-| 34 | 7.1829ms | 1.0968ms | AAD Operational (24) |
-| 24 | 2.9664ms | 550.7µs | MUI Operational (24) |
-| 60 | 2.7287ms | 0s | Hyper-V-Hypervisor-Admin (20) |
-| 49 | 10.127ms | 0s | Bits-Client Operational (19) |
-| 19 | 3.592ms | 1.1702ms | Kernel-EventTracing Admin (19) |
-| 18 | 2.3183ms | 0s | AppReadiness Operational (18) |
-| 24 | 6.7007ms | 0s | HelloForBusiness Operational (18) |
-| 17 | 3.0595ms | 0s | Resource-Exhaustion-Detector Operational (17) |
+| 239850 | 1.817126s | 351.0173ms | Security (20831) |
+| 10000 | 1.5194296s | 64.3602ms | SystemDataArchiver Diagnostic (20364) |
+| 7030 | 480.1845ms | 25.9906ms | User Profile Service Operational (4222) |
+| 82470 | 1.831948s | 185.5703ms | Windows PowerShell (3949) |
+| 11118 | 327.9194ms | 16.996ms | Kernel-IO Operational (2478) |
+| 2312 | 306.5432ms | 23.6069ms | Diagnosis-PCW Operational (2312) |
+| 1999 | 255.4324ms | 16.3635ms | ServerManager-MultiMachine Operational (1999) |
+| 1998 | 250.6895ms | 12.3425ms | Shell-Core AppDefaults (1998) |
+| 1972 | 335.8922ms | 0s | CloudStore Operational (1972) |
+| 2691 | 297.5236ms | 19.0306ms | AppXDeploymentServer Operational (1819) |
+| 1741 | 221.1144ms | 0s | Microsoft-WindowsAzure-Diagnostics Heartbeat (1739) |
+| 1599 | 245.9993ms | 15.7043ms | WinRM Operational (1599) |
+| 1496 | 206.3221ms | 8.7042ms | Microsoft-WindowsAzure-Diagnostics GuestAgent (1496) |
+| 5531 | 163.6727ms | 11.1678ms | Hyper-V-VmSwitch-Operational (1411) |
+| 107799 | 1.4116697s | 205.3484ms | PowerShell Operational (1022) |
+| 1321 | 295.5512ms | 5.53ms | System (913) |
+| 775 | 95.8866ms | 0s | Shell-Core Operational (775) |
+| 698 | 145.126ms | 0s | VHDMP-Operational (698) |
+| 760 | 107.7041ms | 0s | WMI-Activity Operational (526) |
+| 106155 | 1.120256s | 171.9839ms | PowerShellCore Operational (487) |
+| 7113 | 120.851ms | 0s | Windows Firewall With Advanced Security Firewall (461) |
+| 455 | 65.5414ms | 3.3329ms | StateRepository Operational (455) |
+| 1535 | 69.3414ms | 9.2081ms | Windows Defender Operational (455) |
+| 509 | 71.0157ms | 0s | GroupPolicy Operational (419) |
+| 385 | 77.3744ms | 6.2608ms | Hyper-V-VMMS-Operational (385) |
+| 8185 | 118.5865ms | 16.3052ms | Ntfs Operational (317) |
+| 304 | 30.4501ms | 10.5315ms | Winlogon Operational (304) |
+| 8580 | 70.7608ms | 20.1903ms | NTLM Operational (295) |
+| 273 | 40.632ms | 0s | AppReadiness Admin (273) |
+| 2064 | 63.2078ms | 0s | VolumeSnapshot-Driver Operational (258) |
+| 251 | 37.9766ms | 10.6939ms | AppModel-Runtime Admin (251) |
+| 1203 | 70.6684ms | 7.5239ms | Storage-Storport Operational (226) |
+| 399 | 47.662ms | 5.8573ms | LiveId Operational (218) |
+| 1959 | 41.5889ms | 9.0896ms | Kernel-PnP Configuration (211) |
+| 209 | 54.6687ms | 0s | ServerManager-DeploymentProvider Operational (209) |
+| 2469 | 76.8347ms | 11.4866ms | Kernel-Cache Operational (205) |
+| 202 | 29.3878ms | 0s | TerminalServices-RemoteConnectionManager Operational (202) |
+| 4342 | 47.1739ms | 12.832ms | Time-Service Operational (195) |
+| 171 | 25.7577ms | 1.2197ms | DeviceSetupManager Admin (171) |
+| 1340 | 25.3367ms | 0s | Crypto-NCrypt Operational (161) |
+| 890 | 31.7867ms | 0s | NetworkProfile Operational (158) |
+| 337 | 91.044ms | 2.2004ms | Application (150) |
+| 949 | 32.4759ms | 5.5914ms | SmbClient Connectivity (141) |
+| 185 | 57.2673ms | 0s | Hyper-V-VMMS-Admin (140) |
+| 121 | 22.4885ms | 0s | PushNotification-Platform Operational (121) |
+| 309 | 28.3809ms | 0s | Wcmsvc Operational (117) |
+| 112 | 12.1548ms | 8.1521ms | Diagnosis-PLA Operational (112) |
+| 155 | 23.2738ms | 0s | TerminalServices-LocalSessionManager Operational (107) |
+| 500 | 17.3077ms | 0s | Kernel-Boot Operational (100) |
+| 100 | 20.26ms | 9.5299ms | ServerManager-MgmtProvider Operational (100) |
+| 114 | 16.2741ms | 0s | ShellCommon-StartLayoutPopulation Operational (98) |
+| 410 | 30.3936ms | 0s | Crypto-DPAPI Operational (89) |
+| 88 | 15.8676ms | 0s | RemoteDesktopServices-RdpCoreTS Operational (88) |
+| 88 | 25.1598ms | 765.7µs | UniversalTelemetryClient Operational (88) |
+| 72 | 27.6597ms | 1.0627ms | CAPI2 Operational (72) |
+| 631 | 10.2797ms | 0s | SMBServer Operational (70) |
+| 156 | 13.6851ms | 0s | Host-Network-Service-Admin (69) |
+| 98 | 7.0772ms | 0s | Microsoft-Client-Licensing-Platform Admin (66) |
+| 62 | 24.8318ms | 0s | Known Folders API Service (62) |
+| 89 | 35.5184ms | 0s | Kernel-WHEA Operational (61) |
+| 53 | 11.1027ms | 0s | Privacy-Auditing Operational (53) |
+| 52 | 19.1629ms | 86.8µs | AppxPackaging Operational (52) |
+| 50 | 30.3669ms | 0s | Partition Diagnostic (50) |
+| 42 | 18.6149ms | 0s | CodeIntegrity Operational (42) |
+| 76 | 3.0672ms | 0s | Kernel-PnP Device Management (38) |
+| 38 | 24.6964ms | 0s | TaskScheduler Maintenance (38) |
+| 198 | 7.2523ms | 120.6µs | StorageSpaces-Driver Operational (33) |
+| 33 | 7.0756ms | 520.6µs | WindowsUpdateClient Operational (33) |
+| 28 | 4.4767ms | 0s | Hyper-V-Guest-Drivers Admin (28) |
+| 80 | 47.2629ms | 3.0892ms | StorageManagement Operational (27) |
+| 26 | 6.5999ms | 0s | WebAuthN Operational (26) |
+| 25 | 9.1469ms | 0s | NCSI Operational (25) |
+| 25 | 6.5446ms | 0s | Microsoft-WindowsAzure-Status Plugins (25) |
+| 34 | 3.6179ms | 0s | AAD Operational (24) |
+| 24 | 10.1177ms | 2.0233ms | MUI Operational (24) |
+| 22 | 0s | 0s | AppReadiness Operational (22) |
+| 60 | 0s | 8.2359ms | Hyper-V-Hypervisor-Admin (20) |
+| 20 | 0s | 0s | Kernel-EventTracing Admin (20) |
+| 49 | 10.0994ms | 0s | Bits-Client Operational (19) |
+| 24 | 10.0888ms | 0s | HelloForBusiness Operational (18) |
+| 18 | 3.0459ms | 0s | UserPnp DeviceInstall (18) |
+| 17 | 7.0987ms | 0s | Resource-Exhaustion-Detector Operational (17) |
 | 51 | 0s | 0s | Store Operational (17) |
-| 16 | 5.567ms | 0s | AppXDeployment Operational (16) |
-| 16 | 10.1335ms | 0s | KTL Debug (16) |
-| 16 | 0s | 0s | UserPnp DeviceInstall (16) |
-| 14 | 0s | 0s | Containers-BindFlt Operational (14) |
+| 16 | 10.125ms | 0s | AppXDeployment Operational (16) |
+| 16 | 0s | 0s | KTL Debug (16) |
+| 14 | 10.1199ms | 0s | Containers-BindFlt Operational (14) |
 | 14 | 0s | 0s | Containers-Wcifs Operational (14) |
-| 14 | 10.0552ms | 0s | Ntfs WHC (14) |
-| 9 | 5.5188ms | 0s | Hyper-V-Compute-Admin (9) |
+| 14 | 4.5232ms | 0s | Ntfs WHC (14) |
+| 9 | 5.5687ms | 0s | Hyper-V-Compute-Admin (9) |
 | 9 | 0s | 0s | Hyper-V-Compute-Operational (9) |
-| 9 | 4.5707ms | 0s | ProjFS-Filter Operational (9) |
+| 9 | 0s | 0s | ProjFS-Filter Operational (9) |
 | 9 | 0s | 0s | WER-PayloadHealth Operational (9) |
-| 7 | 0s | 0s | DeviceSetupManager Operational (7) |
-| 7 | 0s | 0s | Security-Mitigations KernelMode (7) |
-| 6 | 41.5879ms | 0s | LanguagePackSetup Operational (6) |
-| 25 | 1.1528ms | 516.1µs | Kernel-ShimEngine Operational (5) |
-| 5 | 1.1779ms | 0s | WinINet-Config ProxyConfigChanged (5) |
-| 4 | 18.3878ms | 0s | DataIntegrityScan Admin (4) |
-| 4 | 1.8112ms | 0s | Security-SPP-UX-Notifications ActionCenter (4) |
-| 3 | 29.7931ms | 0s | Microsoft-ServiceFabric Admin (3) |
-| 3 | 26.0316ms | 0s | FileShareShadowCopyProvider Operational (3) |
-| 36 | 1.1502ms | 0s | User Device Registration Admin (3) |
-| 2 | 11.1707ms | 0s | CertificateServicesClient-Lifecycle-System Operational (2) |
-| 2 | 1.1476ms | 0s | Diagnosis-DPS Operational (2) |
-| 19 | 1.6947ms | 0s | StorageManagement-PartUtil Operational (2) |
-| 2 | 23.1286ms | 0s | Storsvc Diagnostic (2) |
-| 2 | 1.6671ms | 0s | TZSync Operational (2) |
-| 2 | 16.8546ms | 0s | TZUtil Operational (2) |
-| 3 | 21.6064ms | 0s | Biometrics Operational (1) |
-| 1 | 44.3484ms | 0s | DeviceManagement-Enterprise-Diagnostics-Provider Admin (1) |
-| 1 | 1.6559ms | 42µs | Dhcp-Client Admin (1) |
-| 17 | 6.4649ms | 0s | SMBServer Security (1) |
-| 1 | 1.1459ms | 0s | Storage-Storport Health (1) |
-| 1 | 14.3972ms | 0s | TWinUI Operational (1) |
-| 6 | 2.8319ms | 0s | WFP Operational (1) |
-| 1 | 1.2022ms | 0s | Microsoft-WindowsAzure-Status GuestAgent (1) |
+| 7 | 0s | 10.1156ms | Security-Mitigations KernelMode (7) |
+| 6 | 36.3689ms | 100.9µs | LanguagePackSetup Operational (6) |
+| 5 | 1.6559ms | 0s | DeviceSetupManager Operational (5) |
+| 25 | 2.5014ms | 0s | Kernel-ShimEngine Operational (5) |
+| 5 | 1.1098ms | 0s | WinINet-Config ProxyConfigChanged (5) |
+| 4 | 17.7805ms | 142.8µs | DataIntegrityScan Admin (4) |
+| 4 | 1.6646ms | 0s | Security-SPP-UX-Notifications ActionCenter (4) |
+| 3 | 26.7869ms | 0s | Microsoft-ServiceFabric Admin (3) |
+| 3 | 23.0011ms | 107.6µs | FileShareShadowCopyProvider Operational (3) |
+| 36 | 1.7701ms | 598.9µs | User Device Registration Admin (3) |
+| 2 | 8.7538ms | 0s | CertificateServicesClient-Lifecycle-System Operational (2) |
+| 2 | 3.0767ms | 0s | Diagnosis-DPS Operational (2) |
+| 2 | 31.5674ms | 0s | Storsvc Diagnostic (2) |
+| 2 | 2.2334ms | 0s | TZSync Operational (2) |
+| 2 | 12.946ms | 0s | TZUtil Operational (2) |
+| 12 | 0s | 0s | WFP Operational (2) |
+| 3 | 20.4922ms | 0s | Biometrics Operational (1) |
+| 1 | 21.3853ms | 0s | DeviceManagement-Enterprise-Diagnostics-Provider Admin (1) |
+| 1 | 1.1122ms | 521µs | Dhcp-Client Admin (1) |
+| 17 | 4.7482ms | 1.3394ms | SMBServer Security (1) |
+| 1 | 13.8415ms | 63.3µs | TWinUI Operational (1) |
+| 1 | 1.1385ms | 0s | Microsoft-WindowsAzure-Status GuestAgent (1) |
 # 🚩 Flags
 ## Help
 Supported command-line flags: `lazyjournal -h`
@@ -1576,7 +1580,7 @@ hotkeys:
 Show audit information for Linux runner in GitHub Actions: `lazyjournal -a`
 ```yaml
 system:
-  date: 14.12.2026 09:16:54
+  date: 15.12.2026 08:57:35
   go: 1.27.0
   os: linux Ubuntu 26.04.1 LTS (Resolute Raccoon)
   arch: amd64
@@ -1588,7 +1592,7 @@ journald:
   - installed: true
     journals:
     - name: System units
-      count: 251
+      count: 250
     - name: User units
       count: 109
     - name: System journals
@@ -1637,222 +1641,222 @@ containerizationSystem:
 # 📄 Logs
 Log of executed commands during interface testing on Linux.
 ```bash
-time=2026-12-14T09:12:18.925Z level=INFO msg="Launching lazyjournal" version=0.8.9 os="" arch="" path=lazyjournal.log format=text
-time=2026-12-14T09:12:18.926Z level=INFO msg=exec action="Checking journalctl installation" command="journalctl --version" mode=local
-time=2026-12-14T09:12:18.930Z level=INFO msg=exec action="Checking journalctl installation" command="journalctl --version" mode=local
-time=2026-12-14T09:12:18.934Z level=INFO msg=exec action="Loading system unit list from systemd" command="systemctl list-units --all --type=service --no-legend --no-pager --output=json" mode=local
-time=2026-12-14T09:12:18.941Z level=INFO msg=exec action="Loading system unit list from systemd" command="systemctl list-unit-files --type=service --all --no-legend --no-pager --output=json --state=enabled,disabled" mode=local
-time=2026-12-14T09:12:19.674Z level=INFO msg=exec action="Checking journalctl installation" command="journalctl --version" mode=local
-time=2026-12-14T09:12:19.677Z level=INFO msg=exec action="Loading user unit list from systemd" command="systemctl --user list-units --all --type=service --no-legend --no-pager --output=json" mode=local
-time=2026-12-14T09:12:19.680Z level=WARN msg="Command failed" action="Loading user unit list from systemd" command="systemctl --user list-units --all --type=service --no-legend --no-pager --output=json" exitCode=1 error="exit status 1" stderr="Failed to connect to bus: Operation not permitted\n"
-time=2026-12-14T09:12:19.680Z level=INFO msg="Error: access denied in systemd via systemctl"
-time=2026-12-14T09:12:19.680Z level=INFO msg=exec action="Loading user unit list from systemd" command="systemctl list-unit-files --type=service --all --no-legend --no-pager --output=json --state=enabled,disabled" mode=local
-time=2026-12-14T09:12:20.420Z level=INFO msg=exec action="Checking journalctl installation" command="journalctl --version" mode=local
-time=2026-12-14T09:12:20.423Z level=INFO msg=exec action="Loading system journal list" command="journalctl --no-pager --field=SYSLOG_IDENTIFIER" mode=local
-time=2026-12-14T09:12:20.428Z level=INFO msg=exec action="Checking journalctl installation" command="journalctl --version" mode=local
-time=2026-12-14T09:12:20.431Z level=INFO msg=exec action="Loading system boot list" command="journalctl --list-boots -o json" mode=local
-time=2026-12-14T09:12:20.435Z level=INFO msg=exec action="Checking auditd installation" command="dpkg-query -W '-f='\\''${Version}'\\''' auditd" mode=local
-time=2026-12-14T09:12:20.446Z level=INFO msg=exec action="Checking journalctl installation" command="journalctl --version" mode=local
-time=2026-12-14T09:12:20.449Z level=INFO msg=exec action="Loading audit rules keys" command="auditctl -l" mode=local
-time=2026-12-14T09:12:20.451Z level=INFO msg=exec action="Loading log file list" command="find /var/log/ -type f -name '*.log' -o -name '*log*' -o -name '*.[0-9]*' -o -name '*.[0-9].*' -o -name '*.pcap' -o -name '*.pcap' -o -name '*.pcap.gz' -o -name '*.pcapng' -o -name '*.pcapng.gz'" mode=local
-time=2026-12-14T09:12:20.453Z level=INFO msg=exec action="Loading log file list" command="find /root -type f -name '*.log' -o -name '*.log.*' -o -name '*.asl' -o -name '*.pcap' -o -name '*.pcap.gz' -o -name '*.pcapng' -o -name '*.pcapng.gz'" mode=local
-time=2026-12-14T09:12:20.540Z level=INFO msg=exec action="Loading log file list for process descriptor" command="lsof -F pcn" mode=local
-time=2026-12-14T09:12:20.974Z level=INFO msg=exec action="Checking docker installation" command="docker --version" mode=local
-time=2026-12-14T09:12:20.991Z level=INFO msg=exec action="Loading container list" command="docker ps -a" mode=local
-time=2026-12-14T09:12:21.006Z level=INFO msg=exec action="Checking docker installation" command="docker --context '' version" mode=local
-time=2026-12-14T09:12:21.027Z level=INFO msg=exec action="Loading docker container list" command="docker --context '' ps -a --format '{{.ID}} {{.Names}} {{.State}}'" mode=local
-time=2026-12-14T09:12:21.042Z level=INFO msg=exec action="Loading docker context list" command="docker context ls -q" mode=local
-time=2026-12-14T09:12:21.056Z level=INFO msg=exec action="Checking docker compose plugin installation" command="docker compose version" mode=local
-time=2026-12-14T09:12:21.338Z level=INFO msg=exec action="Loading docker compose stack list" command="docker compose ls -a" mode=local
-time=2026-12-14T09:12:21.418Z level=INFO msg=exec action="Checking docker compose installation" command="'' version" mode=local
-time=2026-12-14T09:12:21.418Z level=WARN msg="Command failed" action="Checking docker compose installation" command="'' version" error="exec: no command"
-time=2026-12-14T09:12:21.418Z level=INFO msg="Error: not installed (environment not found)"
-time=2026-12-14T09:12:21.418Z level=INFO msg=exec action="Loading docker compose stack list" command="docker --context '' compose ls -a" mode=local
-time=2026-12-14T09:12:21.486Z level=INFO msg=exec action="Checking podman installation" command="podman --version" mode=local
-time=2026-12-14T09:12:21.504Z level=INFO msg=exec action="Loading container list" command="podman ps -a" mode=local
-time=2026-12-14T09:12:21.528Z level=INFO msg=exec action="Checking podman installation" command="podman version" mode=local
-time=2026-12-14T09:12:21.549Z level=INFO msg=exec action="Loading podman container list" command="podman ps -a --format '{{.ID}} {{.Names}} {{.State}}'" mode=local
-time=2026-12-14T09:12:21.572Z level=DEBUG msg="Command completed without output" action="Loading podman container list" command="podman ps -a --format '{{.ID}} {{.Names}} {{.State}}'" exitCode=0
-time=2026-12-14T09:12:21.572Z level=INFO msg=exec action="Checking kubectl installation" command="kubectl version" mode=local
-time=2026-12-14T09:12:24.254Z level=WARN msg="Command failed" action="Checking kubectl installation" command="kubectl version" exitCode=1 error="exit status 1" stderr="The connection to the server localhost:8080 was refused - did you specify the right host or port?\n"
-time=2026-12-14T09:12:24.254Z level=INFO msg=exec action="Loading kubernetes pod list" command="kubectl get pods --context '' --namespace= -o 'jsonpath={range .items[*]}{.metadata.uid} {.metadata.name} {.status.phase}{'\\''\\n'\\''}{end}'" mode=local
-time=2026-12-14T09:12:24.336Z level=WARN msg="Command failed" action="Loading kubernetes pod list" command="kubectl get pods --context '' --namespace= -o 'jsonpath={range .items[*]}{.metadata.uid} {.metadata.name} {.status.phase}{'\\''\\n'\\''}{end}'" exitCode=1 error="exit status 1" stderr="E1214 09:12:24.330446    8876 memcache.go:381] \"Couldn't get current server API group list\" err=\"Get \\\"http://localhost:8080/api?timeout=32s\\\": dial tcp [::1]:8080: connect: connection refused\"\nE1214 09:12:24.331030    8876 memcache.go:381] \"Couldn't get current server API group list\" err=\"Get \\\"http://localhost:8080/api?timeout=32s\\\": dial tcp [::1]:8080: connect: connection refused\"\nE1214 09:12:24.332521    8876 memcache.go:381] \"Couldn't get current server API group list\" err=\"Get \\\"http://localhost:8080/api?timeout=32s\\\": dial tcp [::1]:8080: connect: connection refused\"\nE1214 09:12:24.332937    8876 memcache.go:381] \"Couldn't get current server API group list\" err=\"Get \\\"http://localhost:8080/api?timeout=32s\\\": dial tcp [::1]:8080: connect: connection refused\"\nE1214 09:12:24.334416    8876 memcache.go:381] \"Couldn't get current server API group list\" err=\"Get \\\"http://localhost:8080/api?timeout=32s\\\": dial tcp [::1]:8080: connect: connection refused\"\nThe connection to the server localhost:8080 was refused - did you specify the right host or port?\n"
-time=2026-12-14T09:12:24.336Z level=INFO msg=exec action="Loading kubernetes context list" command="kubectl config get-contexts -o name --context ''" mode=local
-time=2026-12-14T09:12:24.384Z level=DEBUG msg="Command completed without output" action="Loading kubernetes context list" command="kubectl config get-contexts -o name --context ''" exitCode=0
-time=2026-12-14T09:12:24.384Z level=INFO msg=exec action="Loading kubernetes namespace list" command="kubectl get namespaces -o name --context ''" mode=local
-time=2026-12-14T09:12:24.443Z level=WARN msg="Command failed" action="Loading kubernetes namespace list" command="kubectl get namespaces -o name --context ''" exitCode=1 error="exit status 1" stderr="E1214 09:12:24.437276    8888 memcache.go:381] \"Couldn't get current server API group list\" err=\"Get \\\"http://localhost:8080/api?timeout=32s\\\": dial tcp [::1]:8080: connect: connection refused\"\nE1214 09:12:24.437799    8888 memcache.go:381] \"Couldn't get current server API group list\" err=\"Get \\\"http://localhost:8080/api?timeout=32s\\\": dial tcp [::1]:8080: connect: connection refused\"\nE1214 09:12:24.439319    8888 memcache.go:381] \"Couldn't get current server API group list\" err=\"Get \\\"http://localhost:8080/api?timeout=32s\\\": dial tcp [::1]:8080: connect: connection refused\"\nE1214 09:12:24.439797    8888 memcache.go:381] \"Couldn't get current server API group list\" err=\"Get \\\"http://localhost:8080/api?timeout=32s\\\": dial tcp [::1]:8080: connect: connection refused\"\nE1214 09:12:24.440826    8888 memcache.go:381] \"Couldn't get current server API group list\" err=\"Get \\\"http://localhost:8080/api?timeout=32s\\\": dial tcp [::1]:8080: connect: connection refused\"\nThe connection to the server localhost:8080 was refused - did you specify the right host or port?\n"
-time=2026-12-14T09:12:24.452Z level=INFO msg="Launching lazyjournal" version=0.8.9 os="" arch="" path=lazyjournal.log format=text
-time=2026-12-14T09:12:24.453Z level=INFO msg=exec action="Checking journalctl installation" command="journalctl --version" mode=local
-time=2026-12-14T09:12:24.457Z level=INFO msg=exec action="Loading log file list" command="find /var/log/ -type f -name '*.log' -o -name '*log*' -o -name '*.[0-9]*' -o -name '*.[0-9].*' -o -name '*.pcap' -o -name '*.pcap' -o -name '*.pcap.gz' -o -name '*.pcapng' -o -name '*.pcapng.gz'" mode=local
-time=2026-12-14T09:12:24.459Z level=INFO msg=exec action="Checking docker installation" command="docker --context '' version" mode=local
-time=2026-12-14T09:12:24.479Z level=INFO msg=exec action="Loading docker container list" command="docker --context '' ps -a --format '{{.ID}} {{.Names}} {{.State}}'" mode=local
-time=2026-12-14T09:12:27.496Z level=DEBUG msg="test help interface (F1)"
-time=2026-12-14T09:12:27.497Z level=INFO msg=exec action="Loading docker context list" command="docker context ls -q" mode=local
-time=2026-12-14T09:12:27.512Z level=INFO msg=exec action="Loading kubernetes context list" command="kubectl config get-contexts -o name" mode=local
-time=2026-12-14T09:12:27.561Z level=DEBUG msg="Command completed without output" action="Loading kubernetes context list" command="kubectl config get-contexts -o name" exitCode=0
-time=2026-12-14T09:12:27.561Z level=INFO msg=exec action="Loading kubernetes namespace list" command="kubectl get namespace -o name" mode=local
-time=2026-12-14T09:12:27.608Z level=WARN msg="Command failed" action="Loading kubernetes namespace list" command="kubectl get namespace -o name" exitCode=1 error="exit status 1" stderr="E1214 09:12:27.601592    8934 memcache.go:381] \"Couldn't get current server API group list\" err=\"Get \\\"http://localhost:8080/api?timeout=32s\\\": dial tcp [::1]:8080: connect: connection refused\"\nE1214 09:12:27.602067    8934 memcache.go:381] \"Couldn't get current server API group list\" err=\"Get \\\"http://localhost:8080/api?timeout=32s\\\": dial tcp [::1]:8080: connect: connection refused\"\nE1214 09:12:27.603572    8934 memcache.go:381] \"Couldn't get current server API group list\" err=\"Get \\\"http://localhost:8080/api?timeout=32s\\\": dial tcp [::1]:8080: connect: connection refused\"\nE1214 09:12:27.604001    8934 memcache.go:381] \"Couldn't get current server API group list\" err=\"Get \\\"http://localhost:8080/api?timeout=32s\\\": dial tcp [::1]:8080: connect: connection refused\"\nE1214 09:12:27.605512    8934 memcache.go:381] \"Couldn't get current server API group list\" err=\"Get \\\"http://localhost:8080/api?timeout=32s\\\": dial tcp [::1]:8080: connect: connection refused\"\nThe connection to the server localhost:8080 was refused - did you specify the right host or port?\n"
-time=2026-12-14T09:12:27.608Z level=DEBUG msg="test ssh and context manager interface (F2)"
-time=2026-12-14T09:12:30.609Z level=DEBUG msg="test highlighting (coloring)"
-time=2026-12-14T09:12:30.609Z level=DEBUG msg="update log (Ctrl+R)"
-time=2026-12-14T09:12:32.611Z level=DEBUG msg="test filter lists"
-time=2026-12-14T09:12:32.612Z level=DEBUG msg="clear filters before exit (Ctrl+C)"
-time=2026-12-14T09:12:33.613Z level=DEBUG msg="test filter timestamp"
-time=2026-12-14T09:12:33.613Z level=DEBUG msg="tab to journals"
-time=2026-12-14T09:12:39.614Z level=DEBUG msg="List next (right)"
-time=2026-12-14T09:12:42.615Z level=DEBUG msg="User units (UNIT)"
-time=2026-12-14T09:12:45.615Z level=DEBUG msg="System journals (USER_UNIT)"
-time=2026-12-14T09:12:48.616Z level=DEBUG msg="Kernel boot"
-time=2026-12-14T09:12:51.617Z level=DEBUG msg="Audit rules keys (auditd)"
-time=2026-12-14T09:12:54.617Z level=DEBUG msg="System units (services)"
-time=2026-12-14T09:12:54.617Z level=DEBUG msg="List back (left)"
-time=2026-12-14T09:12:57.618Z level=DEBUG msg="Audit rules keys (auditd)"
-time=2026-12-14T09:13:00.619Z level=DEBUG msg="Kernel boot"
-time=2026-12-14T09:13:03.619Z level=DEBUG msg="System journals (USER_UNIT)"
-time=2026-12-14T09:13:06.619Z level=DEBUG msg="User units (UNIT)"
-time=2026-12-14T09:13:09.620Z level=DEBUG msg="System units (services)"
-time=2026-12-14T09:13:09.620Z level=DEBUG msg="test journals"
-time=2026-12-14T09:13:09.620Z level=DEBUG msg="tab to filesystem"
-time=2026-12-14T09:13:11.621Z level=INFO msg=/var/log/alternatives.log action="Reading log file via io_uring"
-time=2026-12-14T09:13:15.622Z level=DEBUG msg="List next (right)"
-time=2026-12-14T09:13:16.123Z level=INFO msg=exec action="Loading log file list" command="find '' -type f -name '*.log' -o -name '*.log.*' -o -name '*.asl' -o -name '*.pcap' -o -name '*.pcap.gz' -o -name '*.pcapng' -o -name '*.pcapng.gz'" mode=local
-time=2026-12-14T09:13:16.125Z level=WARN msg="Command failed" action="Loading log file list" command="find '' -type f -name '*.log' -o -name '*.log.*' -o -name '*.asl' -o -name '*.pcap' -o -name '*.pcap.gz' -o -name '*.pcapng' -o -name '*.pcapng.gz'" exitCode=1 error="exit status 1" stderr="find: ‘’: No such file or directory\n"
-time=2026-12-14T09:13:26.124Z level=DEBUG msg="Custom path"
-time=2026-12-14T09:13:26.624Z level=INFO msg=exec action="Loading log file list for process descriptor" command="lsof -F pcn" mode=local
-time=2026-12-14T09:13:36.625Z level=DEBUG msg="Process descriptor logs"
-time=2026-12-14T09:13:37.126Z level=INFO msg=exec action="Loading log file list" command="find /var/log/ -type f -name '*.log' -o -name '*log*' -o -name '*.[0-9]*' -o -name '*.[0-9].*' -o -name '*.pcap' -o -name '*.pcap' -o -name '*.pcap.gz' -o -name '*.pcapng' -o -name '*.pcapng.gz'" mode=local
-time=2026-12-14T09:13:47.126Z level=DEBUG msg="System var logs"
-time=2026-12-14T09:13:47.126Z level=DEBUG msg="List back (left)"
-time=2026-12-14T09:13:47.626Z level=INFO msg=exec action="Loading log file list for process descriptor" command="lsof -F pcn" mode=local
-time=2026-12-14T09:13:57.626Z level=DEBUG msg="Process descriptor logs"
-time=2026-12-14T09:13:58.127Z level=INFO msg=exec action="Loading log file list" command="find '' -type f -name '*.log' -o -name '*.log.*' -o -name '*.asl' -o -name '*.pcap' -o -name '*.pcap.gz' -o -name '*.pcapng' -o -name '*.pcapng.gz'" mode=local
-time=2026-12-14T09:13:58.129Z level=WARN msg="Command failed" action="Loading log file list" command="find '' -type f -name '*.log' -o -name '*.log.*' -o -name '*.asl' -o -name '*.pcap' -o -name '*.pcap.gz' -o -name '*.pcapng' -o -name '*.pcapng.gz'" exitCode=1 error="exit status 1" stderr="find: ‘’: No such file or directory\n"
-time=2026-12-14T09:14:08.128Z level=DEBUG msg="Custom path"
-time=2026-12-14T09:14:08.628Z level=INFO msg=exec action="Loading log file list" command="find /var/log/ -type f -name '*.log' -o -name '*log*' -o -name '*.[0-9]*' -o -name '*.[0-9].*' -o -name '*.pcap' -o -name '*.pcap' -o -name '*.pcap.gz' -o -name '*.pcapng' -o -name '*.pcapng.gz'" mode=local
-time=2026-12-14T09:14:18.629Z level=DEBUG msg="System var logs"
-time=2026-12-14T09:14:18.629Z level=DEBUG msg="test filesystem"
-time=2026-12-14T09:14:18.629Z level=DEBUG msg="tab to containerization system"
-time=2026-12-14T09:14:20.630Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 10000 0e94f42da037" mode=local
-time=2026-12-14T09:14:24.496Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 10000 0e94f42da037" mode=local
-time=2026-12-14T09:14:24.631Z level=DEBUG msg="List next (right)"
-time=2026-12-14T09:14:24.631Z level=INFO msg=exec action="Checking docker compose installation" command="'' version" mode=local
-time=2026-12-14T09:14:24.631Z level=WARN msg="Command failed" action="Checking docker compose installation" command="'' version" error="exec: no command"
-time=2026-12-14T09:14:26.632Z level=DEBUG msg=Compose
-time=2026-12-14T09:14:26.632Z level=INFO msg=exec action="Checking podman installation" command="podman version" mode=local
-time=2026-12-14T09:14:26.656Z level=INFO msg=exec action="Loading podman container list" command="podman ps -a --format '{{.ID}} {{.Names}} {{.State}}'" mode=local
-time=2026-12-14T09:14:26.679Z level=DEBUG msg="Command completed without output" action="Loading podman container list" command="podman ps -a --format '{{.ID}} {{.Names}} {{.State}}'" exitCode=0
-time=2026-12-14T09:14:28.679Z level=DEBUG msg=Podman
-time=2026-12-14T09:14:28.679Z level=INFO msg=exec action="Checking kubectl installation" command="kubectl version" mode=local
-time=2026-12-14T09:14:28.724Z level=WARN msg="Command failed" action="Checking kubectl installation" command="kubectl version" exitCode=1 error="exit status 1" stderr="The connection to the server localhost:8080 was refused - did you specify the right host or port?\n"
-time=2026-12-14T09:14:28.724Z level=INFO msg=exec action="Checking connection to kubernetes cluster" command="kubectl get nodes" mode=local
-time=2026-12-14T09:14:28.769Z level=WARN msg="Command failed" action="Checking connection to kubernetes cluster" command="kubectl get nodes" exitCode=1 error="exit status 1" output="E1214 09:14:28.763088    9009 memcache.go:381] \"Couldn't get current server API group list\" err=\"Get \\\"http://localhost:8080/api?timeout=32s\\\": dial tcp [::1]:8080: connect: connection refused\"\nE1214 09:14:28.763535    9009 memcache.go:381] \"Couldn't get current server API group list\" err=\"Get \\\"http://localhost:8080/api?timeout=32s\\\": dial tcp [::1]:8080: connect: connection refused\"\nE1214 09:14:28.764983    9009 memcache.go:381] \"Couldn't get current server API group list\" err=\"Get \\\"http://localhost:8080/api?timeout=32s\\\": dial tcp [::1]:8080: connect: connection refused\"\nE1214 09:14:28.765361    9009 memcache.go:381] \"Couldn't get current server API group list\" err=\"Get \\\"http://localhost:8080/api?timeout=32s\\\": dial tcp [::1]:8080: connect: connection refused\"\nE1214 09:14:28.766914    9009 memcache.go:381] \"Couldn't get current server API group list\" err=\"Get \\\"http://localhost:8080/api?timeout=32s\\\": dial tcp [::1]:8080: connect: connection refused\"\nThe connection to the server localhost:8080 was refused - did you specify the right host or port?\n"
-time=2026-12-14T09:14:29.496Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 10000 0e94f42da037" mode=local
-time=2026-12-14T09:14:30.770Z level=DEBUG msg=Kubernetes
-time=2026-12-14T09:14:30.771Z level=INFO msg=exec action="Checking docker installation" command="docker --context '' version" mode=local
-time=2026-12-14T09:14:30.792Z level=INFO msg=exec action="Loading docker container list" command="docker --context '' ps -a --format '{{.ID}} {{.Names}} {{.State}}'" mode=local
-time=2026-12-14T09:14:32.808Z level=DEBUG msg=Docker
-time=2026-12-14T09:14:32.808Z level=DEBUG msg="List back (left)"
-time=2026-12-14T09:14:32.808Z level=INFO msg=exec action="Checking kubectl installation" command="kubectl version" mode=local
-time=2026-12-14T09:14:32.851Z level=WARN msg="Command failed" action="Checking kubectl installation" command="kubectl version" exitCode=1 error="exit status 1" stderr="The connection to the server localhost:8080 was refused - did you specify the right host or port?\n"
-time=2026-12-14T09:14:32.851Z level=INFO msg=exec action="Checking connection to kubernetes cluster" command="kubectl get nodes" mode=local
-time=2026-12-14T09:14:32.898Z level=WARN msg="Command failed" action="Checking connection to kubernetes cluster" command="kubectl get nodes" exitCode=1 error="exit status 1" output="E1214 09:14:32.892210    9053 memcache.go:381] \"Couldn't get current server API group list\" err=\"Get \\\"http://localhost:8080/api?timeout=32s\\\": dial tcp [::1]:8080: connect: connection refused\"\nE1214 09:14:32.892690    9053 memcache.go:381] \"Couldn't get current server API group list\" err=\"Get \\\"http://localhost:8080/api?timeout=32s\\\": dial tcp [::1]:8080: connect: connection refused\"\nE1214 09:14:32.893857    9053 memcache.go:381] \"Couldn't get current server API group list\" err=\"Get \\\"http://localhost:8080/api?timeout=32s\\\": dial tcp [::1]:8080: connect: connection refused\"\nE1214 09:14:32.894230    9053 memcache.go:381] \"Couldn't get current server API group list\" err=\"Get \\\"http://localhost:8080/api?timeout=32s\\\": dial tcp [::1]:8080: connect: connection refused\"\nE1214 09:14:32.895733    9053 memcache.go:381] \"Couldn't get current server API group list\" err=\"Get \\\"http://localhost:8080/api?timeout=32s\\\": dial tcp [::1]:8080: connect: connection refused\"\nThe connection to the server localhost:8080 was refused - did you specify the right host or port?\n"
-time=2026-12-14T09:14:34.496Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 10000 0e94f42da037" mode=local
-time=2026-12-14T09:14:34.899Z level=DEBUG msg=Kubernetes
-time=2026-12-14T09:14:34.899Z level=INFO msg=exec action="Checking podman installation" command="podman version" mode=local
-time=2026-12-14T09:14:34.925Z level=INFO msg=exec action="Loading podman container list" command="podman ps -a --format '{{.ID}} {{.Names}} {{.State}}'" mode=local
-time=2026-12-14T09:14:34.950Z level=DEBUG msg="Command completed without output" action="Loading podman container list" command="podman ps -a --format '{{.ID}} {{.Names}} {{.State}}'" exitCode=0
-time=2026-12-14T09:14:36.951Z level=DEBUG msg=Podman
-time=2026-12-14T09:14:36.951Z level=INFO msg=exec action="Checking docker compose installation" command="'' version" mode=local
-time=2026-12-14T09:14:36.951Z level=WARN msg="Command failed" action="Checking docker compose installation" command="'' version" error="exec: no command"
-time=2026-12-14T09:14:38.951Z level=DEBUG msg=Compose
-time=2026-12-14T09:14:38.951Z level=INFO msg=exec action="Checking docker installation" command="docker --context '' version" mode=local
-time=2026-12-14T09:14:38.973Z level=INFO msg=exec action="Loading docker container list" command="docker --context '' ps -a --format '{{.ID}} {{.Names}} {{.State}}'" mode=local
-time=2026-12-14T09:14:39.496Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 10000 0e94f42da037" mode=local
-time=2026-12-14T09:14:40.990Z level=DEBUG msg=Docker
-time=2026-12-14T09:14:40.990Z level=DEBUG msg="test containers"
-time=2026-12-14T09:14:40.990Z level=DEBUG msg="tab to filter logs"
-time=2026-12-14T09:14:44.496Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 10000 0e94f42da037" mode=local
-time=2026-12-14T09:14:46.993Z level=DEBUG msg="test filter logs output"
-time=2026-12-14T09:14:46.993Z level=DEBUG msg="Filter mode next (up)"
-time=2026-12-14T09:14:47.995Z level=DEBUG msg="Filter fuzzy"
-time=2026-12-14T09:14:48.996Z level=DEBUG msg="Filter regex"
-time=2026-12-14T09:14:49.496Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 10000 0e94f42da037" mode=local
-time=2026-12-14T09:14:49.997Z level=DEBUG msg="Filter timestamp"
-time=2026-12-14T09:14:50.999Z level=DEBUG msg="Filter exact (default)"
-time=2026-12-14T09:14:50.999Z level=DEBUG msg="Filter mode back (down)"
-time=2026-12-14T09:14:52.000Z level=DEBUG msg="Filter timestamp"
-time=2026-12-14T09:14:53.002Z level=DEBUG msg="Filter regex"
-time=2026-12-14T09:14:54.003Z level=DEBUG msg="Filter fuzzy"
-time=2026-12-14T09:14:54.495Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 10000 0e94f42da037" mode=local
-time=2026-12-14T09:14:55.004Z level=DEBUG msg="Filter exact"
-time=2026-12-14T09:14:55.004Z level=DEBUG msg="test filter modes"
-time=2026-12-14T09:14:55.004Z level=DEBUG msg="Tab to logs output"
-time=2026-12-14T09:14:56.004Z level=DEBUG msg="Up tail"
-time=2026-12-14T09:14:56.005Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 20000 0e94f42da037" mode=local
-time=2026-12-14T09:14:57.005Z level=DEBUG msg="Tail 20K"
-time=2026-12-14T09:14:57.006Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 30000 0e94f42da037" mode=local
-time=2026-12-14T09:14:58.006Z level=DEBUG msg="Tail 30K"
-time=2026-12-14T09:14:58.006Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 40000 0e94f42da037" mode=local
-time=2026-12-14T09:14:59.007Z level=DEBUG msg="Tail 40K"
-time=2026-12-14T09:14:59.007Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 50000 0e94f42da037" mode=local
-time=2026-12-14T09:14:59.496Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 50000 0e94f42da037" mode=local
-time=2026-12-14T09:15:00.008Z level=DEBUG msg="Tail 50K"
-time=2026-12-14T09:15:00.008Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 100000 0e94f42da037" mode=local
-time=2026-12-14T09:15:01.009Z level=DEBUG msg="Tail 100K"
-time=2026-12-14T09:15:01.009Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 150000 0e94f42da037" mode=local
-time=2026-12-14T09:15:02.010Z level=DEBUG msg="Tail 150K"
-time=2026-12-14T09:15:02.010Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 200000 0e94f42da037" mode=local
-time=2026-12-14T09:15:03.011Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 200000 0e94f42da037" mode=local
-time=2026-12-14T09:15:04.012Z level=DEBUG msg="Tail 200K"
-time=2026-12-14T09:15:04.012Z level=DEBUG msg="Down tail"
-time=2026-12-14T09:15:04.012Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 150000 0e94f42da037" mode=local
-time=2026-12-14T09:15:04.496Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 150000 0e94f42da037" mode=local
-time=2026-12-14T09:15:05.013Z level=DEBUG msg="Tail 150K"
-time=2026-12-14T09:15:05.013Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 100000 0e94f42da037" mode=local
-time=2026-12-14T09:15:06.013Z level=DEBUG msg="Tail 100K"
-time=2026-12-14T09:15:06.014Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 50000 0e94f42da037" mode=local
-time=2026-12-14T09:15:07.014Z level=DEBUG msg="Tail 50K"
-time=2026-12-14T09:15:07.015Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 40000 0e94f42da037" mode=local
-time=2026-12-14T09:15:08.015Z level=DEBUG msg="Tail 40K"
-time=2026-12-14T09:15:08.016Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 30000 0e94f42da037" mode=local
-time=2026-12-14T09:15:09.016Z level=DEBUG msg="Tail 30K"
-time=2026-12-14T09:15:09.016Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 20000 0e94f42da037" mode=local
-time=2026-12-14T09:15:09.496Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 20000 0e94f42da037" mode=local
-time=2026-12-14T09:15:10.017Z level=DEBUG msg="Tail 20K"
-time=2026-12-14T09:15:10.018Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 10000 0e94f42da037" mode=local
-time=2026-12-14T09:15:11.018Z level=DEBUG msg="Tail 10K (default)"
-time=2026-12-14T09:15:11.018Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 5000 0e94f42da037" mode=local
-time=2026-12-14T09:15:12.019Z level=DEBUG msg="Tail 5K"
-time=2026-12-14T09:15:12.019Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 1000 0e94f42da037" mode=local
-time=2026-12-14T09:15:13.020Z level=DEBUG msg="Tail 1K"
-time=2026-12-14T09:15:13.020Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 500 0e94f42da037" mode=local
-time=2026-12-14T09:15:14.021Z level=DEBUG msg="Tail 500"
-time=2026-12-14T09:15:14.021Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 200 0e94f42da037" mode=local
-time=2026-12-14T09:15:14.496Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 200 0e94f42da037" mode=local
-time=2026-12-14T09:15:15.022Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 200 0e94f42da037" mode=local
-time=2026-12-14T09:15:16.023Z level=DEBUG msg="Tail 200"
-time=2026-12-14T09:15:16.023Z level=DEBUG msg="Up tail (return)"
-time=2026-12-14T09:15:16.023Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 500 0e94f42da037" mode=local
-time=2026-12-14T09:15:17.024Z level=DEBUG msg="Tail 500"
-time=2026-12-14T09:15:17.025Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 1000 0e94f42da037" mode=local
-time=2026-12-14T09:15:18.025Z level=DEBUG msg="Tail 1K"
-time=2026-12-14T09:15:18.026Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 5000 0e94f42da037" mode=local
-time=2026-12-14T09:15:19.027Z level=DEBUG msg="Tail 5K"
-time=2026-12-14T09:15:19.027Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 10000 0e94f42da037" mode=local
-time=2026-12-14T09:15:19.496Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 10000 0e94f42da037" mode=local
-time=2026-12-14T09:15:20.028Z level=DEBUG msg="Tail 10K"
-time=2026-12-14T09:15:20.028Z level=DEBUG msg="Up logs output on 1"
-time=2026-12-14T09:15:21.028Z level=DEBUG msg="Up logs output on 10 (Shift+Up)"
-time=2026-12-14T09:15:22.030Z level=DEBUG msg="Up logs output on 500 (Alt+Up)"
-time=2026-12-14T09:15:24.032Z level=DEBUG msg="Down logs output on 1"
-time=2026-12-14T09:15:25.033Z level=DEBUG msg="Down logs output on 10 (Shift+Down)"
-time=2026-12-14T09:15:26.034Z level=DEBUG msg="Down logs output on 500 (Alt+Down)"
-time=2026-12-14T09:15:27.036Z level=DEBUG msg="Move log output to top (Ctrl+A/Home)"
-time=2026-12-14T09:15:28.036Z level=DEBUG msg="Move log output to down (Ctrl+E/End)"
-time=2026-12-14T09:15:29.038Z level=DEBUG msg="test log output"
-time=2026-12-14T09:15:37.043Z level=DEBUG msg="test back tab (Shift+Tab)"
-time=2026-12-14T09:15:43.047Z level=DEBUG msg="test mouse"
-time=2026-12-14T09:15:44.495Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 10000 0e94f42da037" mode=local
-time=2026-12-14T09:15:49.495Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 10000 0e94f42da037" mode=local
-time=2026-12-14T09:15:53.055Z level=DEBUG msg="test clipboard"
+time=2026-12-15T08:51:14.425Z level=INFO msg="Launching lazyjournal" version=0.8.9 os="" arch="" path=lazyjournal.log format=text
+time=2026-12-15T08:51:14.425Z level=INFO msg=exec action="Checking journalctl installation" command="journalctl --version" mode=local
+time=2026-12-15T08:51:14.427Z level=INFO msg=exec action="Checking journalctl installation" command="journalctl --version" mode=local
+time=2026-12-15T08:51:14.429Z level=INFO msg=exec action="Loading system unit list from systemd" command="systemctl list-units --all --type=service --no-legend --no-pager --output=json" mode=local
+time=2026-12-15T08:51:14.434Z level=INFO msg=exec action="Loading system unit list from systemd" command="systemctl list-unit-files --type=service --all --no-legend --no-pager --output=json --state=enabled,disabled" mode=local
+time=2026-12-15T08:51:14.738Z level=INFO msg=exec action="Checking journalctl installation" command="journalctl --version" mode=local
+time=2026-12-15T08:51:14.740Z level=INFO msg=exec action="Loading user unit list from systemd" command="systemctl --user list-units --all --type=service --no-legend --no-pager --output=json" mode=local
+time=2026-12-15T08:51:14.742Z level=WARN msg="Command failed" action="Loading user unit list from systemd" command="systemctl --user list-units --all --type=service --no-legend --no-pager --output=json" exitCode=1 error="exit status 1" stderr="Failed to connect to bus: Operation not permitted\n"
+time=2026-12-15T08:51:14.742Z level=INFO msg="Error: access denied in systemd via systemctl"
+time=2026-12-15T08:51:14.743Z level=INFO msg=exec action="Loading user unit list from systemd" command="systemctl list-unit-files --type=service --all --no-legend --no-pager --output=json --state=enabled,disabled" mode=local
+time=2026-12-15T08:51:15.046Z level=INFO msg=exec action="Checking journalctl installation" command="journalctl --version" mode=local
+time=2026-12-15T08:51:15.049Z level=INFO msg=exec action="Loading system journal list" command="journalctl --no-pager --field=SYSLOG_IDENTIFIER" mode=local
+time=2026-12-15T08:51:15.052Z level=INFO msg=exec action="Checking journalctl installation" command="journalctl --version" mode=local
+time=2026-12-15T08:51:15.055Z level=INFO msg=exec action="Loading system boot list" command="journalctl --list-boots -o json" mode=local
+time=2026-12-15T08:51:15.057Z level=INFO msg=exec action="Checking auditd installation" command="dpkg-query -W '-f='\\''${Version}'\\''' auditd" mode=local
+time=2026-12-15T08:51:15.066Z level=INFO msg=exec action="Checking journalctl installation" command="journalctl --version" mode=local
+time=2026-12-15T08:51:15.069Z level=INFO msg=exec action="Loading audit rules keys" command="auditctl -l" mode=local
+time=2026-12-15T08:51:15.069Z level=INFO msg=exec action="Loading log file list" command="find /var/log/ -type f -name '*.log' -o -name '*log*' -o -name '*.[0-9]*' -o -name '*.[0-9].*' -o -name '*.pcap' -o -name '*.pcap' -o -name '*.pcap.gz' -o -name '*.pcapng' -o -name '*.pcapng.gz'" mode=local
+time=2026-12-15T08:51:15.071Z level=INFO msg=exec action="Loading log file list" command="find /root -type f -name '*.log' -o -name '*.log.*' -o -name '*.asl' -o -name '*.pcap' -o -name '*.pcap.gz' -o -name '*.pcapng' -o -name '*.pcapng.gz'" mode=local
+time=2026-12-15T08:51:15.120Z level=INFO msg=exec action="Loading log file list for process descriptor" command="lsof -F pcn" mode=local
+time=2026-12-15T08:51:15.410Z level=INFO msg=exec action="Checking docker installation" command="docker --version" mode=local
+time=2026-12-15T08:51:15.421Z level=INFO msg=exec action="Loading container list" command="docker ps -a" mode=local
+time=2026-12-15T08:51:15.434Z level=INFO msg=exec action="Checking docker installation" command="docker --context '' version" mode=local
+time=2026-12-15T08:51:15.449Z level=INFO msg=exec action="Loading docker container list" command="docker --context '' ps -a --format '{{.ID}} {{.Names}} {{.State}}'" mode=local
+time=2026-12-15T08:51:15.459Z level=INFO msg=exec action="Loading docker context list" command="docker context ls -q" mode=local
+time=2026-12-15T08:51:15.470Z level=INFO msg=exec action="Checking docker compose plugin installation" command="docker compose version" mode=local
+time=2026-12-15T08:51:15.663Z level=INFO msg=exec action="Loading docker compose stack list" command="docker compose ls -a" mode=local
+time=2026-12-15T08:51:15.724Z level=INFO msg=exec action="Checking docker compose installation" command="'' version" mode=local
+time=2026-12-15T08:51:15.724Z level=WARN msg="Command failed" action="Checking docker compose installation" command="'' version" error="exec: no command"
+time=2026-12-15T08:51:15.724Z level=INFO msg="Error: not installed (environment not found)"
+time=2026-12-15T08:51:15.724Z level=INFO msg=exec action="Loading docker compose stack list" command="docker --context '' compose ls -a" mode=local
+time=2026-12-15T08:51:15.776Z level=INFO msg=exec action="Checking podman installation" command="podman --version" mode=local
+time=2026-12-15T08:51:15.790Z level=INFO msg=exec action="Loading container list" command="podman ps -a" mode=local
+time=2026-12-15T08:51:15.806Z level=INFO msg=exec action="Checking podman installation" command="podman version" mode=local
+time=2026-12-15T08:51:15.821Z level=INFO msg=exec action="Loading podman container list" command="podman ps -a --format '{{.ID}} {{.Names}} {{.State}}'" mode=local
+time=2026-12-15T08:51:15.836Z level=DEBUG msg="Command completed without output" action="Loading podman container list" command="podman ps -a --format '{{.ID}} {{.Names}} {{.State}}'" exitCode=0
+time=2026-12-15T08:51:15.836Z level=INFO msg=exec action="Checking kubectl installation" command="kubectl version" mode=local
+time=2026-12-15T08:51:18.771Z level=WARN msg="Command failed" action="Checking kubectl installation" command="kubectl version" exitCode=1 error="exit status 1" stderr="The connection to the server localhost:8080 was refused - did you specify the right host or port?\n"
+time=2026-12-15T08:51:18.771Z level=INFO msg=exec action="Loading kubernetes pod list" command="kubectl get pods --context '' --namespace= -o 'jsonpath={range .items[*]}{.metadata.uid} {.metadata.name} {.status.phase}{'\\''\\n'\\''}{end}'" mode=local
+time=2026-12-15T08:51:18.828Z level=WARN msg="Command failed" action="Loading kubernetes pod list" command="kubectl get pods --context '' --namespace= -o 'jsonpath={range .items[*]}{.metadata.uid} {.metadata.name} {.status.phase}{'\\''\\n'\\''}{end}'" exitCode=1 error="exit status 1" stderr="E1215 08:51:18.823565    8500 memcache.go:381] \"Couldn't get current server API group list\" err=\"Get \\\"http://localhost:8080/api?timeout=32s\\\": dial tcp [::1]:8080: connect: connection refused\"\nE1215 08:51:18.823921    8500 memcache.go:381] \"Couldn't get current server API group list\" err=\"Get \\\"http://localhost:8080/api?timeout=32s\\\": dial tcp [::1]:8080: connect: connection refused\"\nE1215 08:51:18.825330    8500 memcache.go:381] \"Couldn't get current server API group list\" err=\"Get \\\"http://localhost:8080/api?timeout=32s\\\": dial tcp [::1]:8080: connect: connection refused\"\nE1215 08:51:18.825581    8500 memcache.go:381] \"Couldn't get current server API group list\" err=\"Get \\\"http://localhost:8080/api?timeout=32s\\\": dial tcp [::1]:8080: connect: connection refused\"\nE1215 08:51:18.826954    8500 memcache.go:381] \"Couldn't get current server API group list\" err=\"Get \\\"http://localhost:8080/api?timeout=32s\\\": dial tcp [::1]:8080: connect: connection refused\"\nThe connection to the server localhost:8080 was refused - did you specify the right host or port?\n"
+time=2026-12-15T08:51:18.828Z level=INFO msg=exec action="Loading kubernetes context list" command="kubectl config get-contexts -o name --context ''" mode=local
+time=2026-12-15T08:51:18.869Z level=DEBUG msg="Command completed without output" action="Loading kubernetes context list" command="kubectl config get-contexts -o name --context ''" exitCode=0
+time=2026-12-15T08:51:18.869Z level=INFO msg=exec action="Loading kubernetes namespace list" command="kubectl get namespaces -o name --context ''" mode=local
+time=2026-12-15T08:51:18.921Z level=WARN msg="Command failed" action="Loading kubernetes namespace list" command="kubectl get namespaces -o name --context ''" exitCode=1 error="exit status 1" stderr="E1215 08:51:18.917078    8512 memcache.go:381] \"Couldn't get current server API group list\" err=\"Get \\\"http://localhost:8080/api?timeout=32s\\\": dial tcp [::1]:8080: connect: connection refused\"\nE1215 08:51:18.917397    8512 memcache.go:381] \"Couldn't get current server API group list\" err=\"Get \\\"http://localhost:8080/api?timeout=32s\\\": dial tcp [::1]:8080: connect: connection refused\"\nE1215 08:51:18.918732    8512 memcache.go:381] \"Couldn't get current server API group list\" err=\"Get \\\"http://localhost:8080/api?timeout=32s\\\": dial tcp [::1]:8080: connect: connection refused\"\nE1215 08:51:18.918986    8512 memcache.go:381] \"Couldn't get current server API group list\" err=\"Get \\\"http://localhost:8080/api?timeout=32s\\\": dial tcp [::1]:8080: connect: connection refused\"\nE1215 08:51:18.920301    8512 memcache.go:381] \"Couldn't get current server API group list\" err=\"Get \\\"http://localhost:8080/api?timeout=32s\\\": dial tcp [::1]:8080: connect: connection refused\"\nThe connection to the server localhost:8080 was refused - did you specify the right host or port?\n"
+time=2026-12-15T08:51:21.928Z level=INFO msg="Launching lazyjournal" version=0.8.9 os="" arch="" path=lazyjournal.log format=text
+time=2026-12-15T08:51:21.928Z level=INFO msg=exec action="Checking journalctl installation" command="journalctl --version" mode=local
+time=2026-12-15T08:51:21.931Z level=INFO msg=exec action="Loading log file list" command="find /var/log/ -type f -name '*.log' -o -name '*log*' -o -name '*.[0-9]*' -o -name '*.[0-9].*' -o -name '*.pcap' -o -name '*.pcap' -o -name '*.pcap.gz' -o -name '*.pcapng' -o -name '*.pcapng.gz'" mode=local
+time=2026-12-15T08:51:21.933Z level=INFO msg=exec action="Checking docker installation" command="docker --context '' version" mode=local
+time=2026-12-15T08:51:21.949Z level=INFO msg=exec action="Loading docker container list" command="docker --context '' ps -a --format '{{.ID}} {{.Names}} {{.State}}'" mode=local
+time=2026-12-15T08:51:24.962Z level=DEBUG msg="test help interface (F1)"
+time=2026-12-15T08:51:24.963Z level=INFO msg=exec action="Loading docker context list" command="docker context ls -q" mode=local
+time=2026-12-15T08:51:24.976Z level=INFO msg=exec action="Loading kubernetes context list" command="kubectl config get-contexts -o name" mode=local
+time=2026-12-15T08:51:25.009Z level=DEBUG msg="Command completed without output" action="Loading kubernetes context list" command="kubectl config get-contexts -o name" exitCode=0
+time=2026-12-15T08:51:25.009Z level=INFO msg=exec action="Loading kubernetes namespace list" command="kubectl get namespace -o name" mode=local
+time=2026-12-15T08:51:25.050Z level=WARN msg="Command failed" action="Loading kubernetes namespace list" command="kubectl get namespace -o name" exitCode=1 error="exit status 1" stderr="E1215 08:51:25.044962    8607 memcache.go:381] \"Couldn't get current server API group list\" err=\"Get \\\"http://localhost:8080/api?timeout=32s\\\": dial tcp [::1]:8080: connect: connection refused\"\nE1215 08:51:25.045383    8607 memcache.go:381] \"Couldn't get current server API group list\" err=\"Get \\\"http://localhost:8080/api?timeout=32s\\\": dial tcp [::1]:8080: connect: connection refused\"\nE1215 08:51:25.046377    8607 memcache.go:381] \"Couldn't get current server API group list\" err=\"Get \\\"http://localhost:8080/api?timeout=32s\\\": dial tcp [::1]:8080: connect: connection refused\"\nE1215 08:51:25.047718    8607 memcache.go:381] \"Couldn't get current server API group list\" err=\"Get \\\"http://localhost:8080/api?timeout=32s\\\": dial tcp [::1]:8080: connect: connection refused\"\nE1215 08:51:25.047976    8607 memcache.go:381] \"Couldn't get current server API group list\" err=\"Get \\\"http://localhost:8080/api?timeout=32s\\\": dial tcp [::1]:8080: connect: connection refused\"\nThe connection to the server localhost:8080 was refused - did you specify the right host or port?\n"
+time=2026-12-15T08:51:25.050Z level=DEBUG msg="test ssh and context manager interface (F2)"
+time=2026-12-15T08:51:28.051Z level=DEBUG msg="test highlighting (coloring)"
+time=2026-12-15T08:51:28.051Z level=DEBUG msg="update log (Ctrl+R)"
+time=2026-12-15T08:51:30.052Z level=DEBUG msg="test filter lists"
+time=2026-12-15T08:51:30.053Z level=DEBUG msg="clear filters before exit (Ctrl+C)"
+time=2026-12-15T08:51:31.053Z level=DEBUG msg="test filter timestamp"
+time=2026-12-15T08:51:31.053Z level=DEBUG msg="tab to journals"
+time=2026-12-15T08:51:37.056Z level=DEBUG msg="List next (right)"
+time=2026-12-15T08:51:40.057Z level=DEBUG msg="User units (UNIT)"
+time=2026-12-15T08:51:43.058Z level=DEBUG msg="System journals (USER_UNIT)"
+time=2026-12-15T08:51:46.058Z level=DEBUG msg="Kernel boot"
+time=2026-12-15T08:51:49.059Z level=DEBUG msg="Audit rules keys (auditd)"
+time=2026-12-15T08:51:52.059Z level=DEBUG msg="System units (services)"
+time=2026-12-15T08:51:52.059Z level=DEBUG msg="List back (left)"
+time=2026-12-15T08:51:55.060Z level=DEBUG msg="Audit rules keys (auditd)"
+time=2026-12-15T08:51:58.060Z level=DEBUG msg="Kernel boot"
+time=2026-12-15T08:52:01.061Z level=DEBUG msg="System journals (USER_UNIT)"
+time=2026-12-15T08:52:04.062Z level=DEBUG msg="User units (UNIT)"
+time=2026-12-15T08:52:07.063Z level=DEBUG msg="System units (services)"
+time=2026-12-15T08:52:07.063Z level=DEBUG msg="test journals"
+time=2026-12-15T08:52:07.063Z level=DEBUG msg="tab to filesystem"
+time=2026-12-15T08:52:09.064Z level=INFO msg=/var/log/alternatives.log action="Reading log file via io_uring"
+time=2026-12-15T08:52:13.066Z level=DEBUG msg="List next (right)"
+time=2026-12-15T08:52:13.566Z level=INFO msg=exec action="Loading log file list" command="find '' -type f -name '*.log' -o -name '*.log.*' -o -name '*.asl' -o -name '*.pcap' -o -name '*.pcap.gz' -o -name '*.pcapng' -o -name '*.pcapng.gz'" mode=local
+time=2026-12-15T08:52:13.567Z level=WARN msg="Command failed" action="Loading log file list" command="find '' -type f -name '*.log' -o -name '*.log.*' -o -name '*.asl' -o -name '*.pcap' -o -name '*.pcap.gz' -o -name '*.pcapng' -o -name '*.pcapng.gz'" exitCode=1 error="exit status 1" stderr="find: ‘’: No such file or directory\n"
+time=2026-12-15T08:52:23.566Z level=DEBUG msg="Custom path"
+time=2026-12-15T08:52:24.068Z level=INFO msg=exec action="Loading log file list for process descriptor" command="lsof -F pcn" mode=local
+time=2026-12-15T08:52:34.068Z level=DEBUG msg="Process descriptor logs"
+time=2026-12-15T08:52:34.569Z level=INFO msg=exec action="Loading log file list" command="find /var/log/ -type f -name '*.log' -o -name '*log*' -o -name '*.[0-9]*' -o -name '*.[0-9].*' -o -name '*.pcap' -o -name '*.pcap' -o -name '*.pcap.gz' -o -name '*.pcapng' -o -name '*.pcapng.gz'" mode=local
+time=2026-12-15T08:52:44.569Z level=DEBUG msg="System var logs"
+time=2026-12-15T08:52:44.569Z level=DEBUG msg="List back (left)"
+time=2026-12-15T08:52:45.070Z level=INFO msg=exec action="Loading log file list for process descriptor" command="lsof -F pcn" mode=local
+time=2026-12-15T08:52:55.070Z level=DEBUG msg="Process descriptor logs"
+time=2026-12-15T08:52:55.571Z level=INFO msg=exec action="Loading log file list" command="find '' -type f -name '*.log' -o -name '*.log.*' -o -name '*.asl' -o -name '*.pcap' -o -name '*.pcap.gz' -o -name '*.pcapng' -o -name '*.pcapng.gz'" mode=local
+time=2026-12-15T08:52:55.573Z level=WARN msg="Command failed" action="Loading log file list" command="find '' -type f -name '*.log' -o -name '*.log.*' -o -name '*.asl' -o -name '*.pcap' -o -name '*.pcap.gz' -o -name '*.pcapng' -o -name '*.pcapng.gz'" exitCode=1 error="exit status 1" stderr="find: ‘’: No such file or directory\n"
+time=2026-12-15T08:53:05.572Z level=DEBUG msg="Custom path"
+time=2026-12-15T08:53:06.073Z level=INFO msg=exec action="Loading log file list" command="find /var/log/ -type f -name '*.log' -o -name '*log*' -o -name '*.[0-9]*' -o -name '*.[0-9].*' -o -name '*.pcap' -o -name '*.pcap' -o -name '*.pcap.gz' -o -name '*.pcapng' -o -name '*.pcapng.gz'" mode=local
+time=2026-12-15T08:53:16.073Z level=DEBUG msg="System var logs"
+time=2026-12-15T08:53:16.073Z level=DEBUG msg="test filesystem"
+time=2026-12-15T08:53:16.073Z level=DEBUG msg="tab to containerization system"
+time=2026-12-15T08:53:18.075Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 10000 5e29fbc0d3a9" mode=local
+time=2026-12-15T08:53:21.961Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 10000 5e29fbc0d3a9" mode=local
+time=2026-12-15T08:53:22.076Z level=DEBUG msg="List next (right)"
+time=2026-12-15T08:53:22.076Z level=INFO msg=exec action="Checking docker compose installation" command="'' version" mode=local
+time=2026-12-15T08:53:22.076Z level=WARN msg="Command failed" action="Checking docker compose installation" command="'' version" error="exec: no command"
+time=2026-12-15T08:53:24.077Z level=DEBUG msg=Compose
+time=2026-12-15T08:53:24.077Z level=INFO msg=exec action="Checking podman installation" command="podman version" mode=local
+time=2026-12-15T08:53:24.094Z level=INFO msg=exec action="Loading podman container list" command="podman ps -a --format '{{.ID}} {{.Names}} {{.State}}'" mode=local
+time=2026-12-15T08:53:24.111Z level=DEBUG msg="Command completed without output" action="Loading podman container list" command="podman ps -a --format '{{.ID}} {{.Names}} {{.State}}'" exitCode=0
+time=2026-12-15T08:53:26.111Z level=DEBUG msg=Podman
+time=2026-12-15T08:53:26.111Z level=INFO msg=exec action="Checking kubectl installation" command="kubectl version" mode=local
+time=2026-12-15T08:53:26.167Z level=WARN msg="Command failed" action="Checking kubectl installation" command="kubectl version" exitCode=1 error="exit status 1" stderr="The connection to the server localhost:8080 was refused - did you specify the right host or port?\n"
+time=2026-12-15T08:53:26.167Z level=INFO msg=exec action="Checking connection to kubernetes cluster" command="kubectl get nodes" mode=local
+time=2026-12-15T08:53:26.203Z level=WARN msg="Command failed" action="Checking connection to kubernetes cluster" command="kubectl get nodes" exitCode=1 error="exit status 1" output="E1215 08:53:26.198137    8681 memcache.go:381] \"Couldn't get current server API group list\" err=\"Get \\\"http://localhost:8080/api?timeout=32s\\\": dial tcp [::1]:8080: connect: connection refused\"\nE1215 08:53:26.198483    8681 memcache.go:381] \"Couldn't get current server API group list\" err=\"Get \\\"http://localhost:8080/api?timeout=32s\\\": dial tcp [::1]:8080: connect: connection refused\"\nE1215 08:53:26.199920    8681 memcache.go:381] \"Couldn't get current server API group list\" err=\"Get \\\"http://localhost:8080/api?timeout=32s\\\": dial tcp [::1]:8080: connect: connection refused\"\nE1215 08:53:26.200148    8681 memcache.go:381] \"Couldn't get current server API group list\" err=\"Get \\\"http://localhost:8080/api?timeout=32s\\\": dial tcp [::1]:8080: connect: connection refused\"\nE1215 08:53:26.201603    8681 memcache.go:381] \"Couldn't get current server API group list\" err=\"Get \\\"http://localhost:8080/api?timeout=32s\\\": dial tcp [::1]:8080: connect: connection refused\"\nThe connection to the server localhost:8080 was refused - did you specify the right host or port?\n"
+time=2026-12-15T08:53:26.962Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 10000 5e29fbc0d3a9" mode=local
+time=2026-12-15T08:53:28.205Z level=DEBUG msg=Kubernetes
+time=2026-12-15T08:53:28.205Z level=INFO msg=exec action="Checking docker installation" command="docker --context '' version" mode=local
+time=2026-12-15T08:53:28.223Z level=INFO msg=exec action="Loading docker container list" command="docker --context '' ps -a --format '{{.ID}} {{.Names}} {{.State}}'" mode=local
+time=2026-12-15T08:53:30.235Z level=DEBUG msg=Docker
+time=2026-12-15T08:53:30.235Z level=DEBUG msg="List back (left)"
+time=2026-12-15T08:53:30.235Z level=INFO msg=exec action="Checking kubectl installation" command="kubectl version" mode=local
+time=2026-12-15T08:53:30.269Z level=WARN msg="Command failed" action="Checking kubectl installation" command="kubectl version" exitCode=1 error="exit status 1" stderr="The connection to the server localhost:8080 was refused - did you specify the right host or port?\n"
+time=2026-12-15T08:53:30.269Z level=INFO msg=exec action="Checking connection to kubernetes cluster" command="kubectl get nodes" mode=local
+time=2026-12-15T08:53:30.305Z level=WARN msg="Command failed" action="Checking connection to kubernetes cluster" command="kubectl get nodes" exitCode=1 error="exit status 1" output="E1215 08:53:30.300154    8725 memcache.go:381] \"Couldn't get current server API group list\" err=\"Get \\\"http://localhost:8080/api?timeout=32s\\\": dial tcp [::1]:8080: connect: connection refused\"\nE1215 08:53:30.300561    8725 memcache.go:381] \"Couldn't get current server API group list\" err=\"Get \\\"http://localhost:8080/api?timeout=32s\\\": dial tcp [::1]:8080: connect: connection refused\"\nE1215 08:53:30.301894    8725 memcache.go:381] \"Couldn't get current server API group list\" err=\"Get \\\"http://localhost:8080/api?timeout=32s\\\": dial tcp [::1]:8080: connect: connection refused\"\nE1215 08:53:30.302195    8725 memcache.go:381] \"Couldn't get current server API group list\" err=\"Get \\\"http://localhost:8080/api?timeout=32s\\\": dial tcp [::1]:8080: connect: connection refused\"\nE1215 08:53:30.303533    8725 memcache.go:381] \"Couldn't get current server API group list\" err=\"Get \\\"http://localhost:8080/api?timeout=32s\\\": dial tcp [::1]:8080: connect: connection refused\"\nThe connection to the server localhost:8080 was refused - did you specify the right host or port?\n"
+time=2026-12-15T08:53:31.962Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 10000 5e29fbc0d3a9" mode=local
+time=2026-12-15T08:53:32.306Z level=DEBUG msg=Kubernetes
+time=2026-12-15T08:53:32.306Z level=INFO msg=exec action="Checking podman installation" command="podman version" mode=local
+time=2026-12-15T08:53:32.324Z level=INFO msg=exec action="Loading podman container list" command="podman ps -a --format '{{.ID}} {{.Names}} {{.State}}'" mode=local
+time=2026-12-15T08:53:32.341Z level=DEBUG msg="Command completed without output" action="Loading podman container list" command="podman ps -a --format '{{.ID}} {{.Names}} {{.State}}'" exitCode=0
+time=2026-12-15T08:53:34.342Z level=DEBUG msg=Podman
+time=2026-12-15T08:53:34.342Z level=INFO msg=exec action="Checking docker compose installation" command="'' version" mode=local
+time=2026-12-15T08:53:34.342Z level=WARN msg="Command failed" action="Checking docker compose installation" command="'' version" error="exec: no command"
+time=2026-12-15T08:53:36.342Z level=DEBUG msg=Compose
+time=2026-12-15T08:53:36.342Z level=INFO msg=exec action="Checking docker installation" command="docker --context '' version" mode=local
+time=2026-12-15T08:53:36.360Z level=INFO msg=exec action="Loading docker container list" command="docker --context '' ps -a --format '{{.ID}} {{.Names}} {{.State}}'" mode=local
+time=2026-12-15T08:53:36.961Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 10000 5e29fbc0d3a9" mode=local
+time=2026-12-15T08:53:38.375Z level=DEBUG msg=Docker
+time=2026-12-15T08:53:38.375Z level=DEBUG msg="test containers"
+time=2026-12-15T08:53:38.375Z level=DEBUG msg="tab to filter logs"
+time=2026-12-15T08:53:41.961Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 10000 5e29fbc0d3a9" mode=local
+time=2026-12-15T08:53:44.377Z level=DEBUG msg="test filter logs output"
+time=2026-12-15T08:53:44.377Z level=DEBUG msg="Filter mode next (up)"
+time=2026-12-15T08:53:45.379Z level=DEBUG msg="Filter fuzzy"
+time=2026-12-15T08:53:46.380Z level=DEBUG msg="Filter regex"
+time=2026-12-15T08:53:46.961Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 10000 5e29fbc0d3a9" mode=local
+time=2026-12-15T08:53:47.381Z level=DEBUG msg="Filter timestamp"
+time=2026-12-15T08:53:48.382Z level=DEBUG msg="Filter exact (default)"
+time=2026-12-15T08:53:48.382Z level=DEBUG msg="Filter mode back (down)"
+time=2026-12-15T08:53:49.383Z level=DEBUG msg="Filter timestamp"
+time=2026-12-15T08:53:50.384Z level=DEBUG msg="Filter regex"
+time=2026-12-15T08:53:51.385Z level=DEBUG msg="Filter fuzzy"
+time=2026-12-15T08:53:51.962Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 10000 5e29fbc0d3a9" mode=local
+time=2026-12-15T08:53:52.386Z level=DEBUG msg="Filter exact"
+time=2026-12-15T08:53:52.386Z level=DEBUG msg="test filter modes"
+time=2026-12-15T08:53:52.386Z level=DEBUG msg="Tab to logs output"
+time=2026-12-15T08:53:53.387Z level=DEBUG msg="Up tail"
+time=2026-12-15T08:53:53.387Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 20000 5e29fbc0d3a9" mode=local
+time=2026-12-15T08:53:54.387Z level=DEBUG msg="Tail 20K"
+time=2026-12-15T08:53:54.388Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 30000 5e29fbc0d3a9" mode=local
+time=2026-12-15T08:53:55.388Z level=DEBUG msg="Tail 30K"
+time=2026-12-15T08:53:55.388Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 40000 5e29fbc0d3a9" mode=local
+time=2026-12-15T08:53:56.388Z level=DEBUG msg="Tail 40K"
+time=2026-12-15T08:53:56.389Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 50000 5e29fbc0d3a9" mode=local
+time=2026-12-15T08:53:56.962Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 50000 5e29fbc0d3a9" mode=local
+time=2026-12-15T08:53:57.388Z level=DEBUG msg="Tail 50K"
+time=2026-12-15T08:53:57.389Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 100000 5e29fbc0d3a9" mode=local
+time=2026-12-15T08:53:58.389Z level=DEBUG msg="Tail 100K"
+time=2026-12-15T08:53:58.390Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 150000 5e29fbc0d3a9" mode=local
+time=2026-12-15T08:53:59.390Z level=DEBUG msg="Tail 150K"
+time=2026-12-15T08:53:59.391Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 200000 5e29fbc0d3a9" mode=local
+time=2026-12-15T08:54:00.391Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 200000 5e29fbc0d3a9" mode=local
+time=2026-12-15T08:54:01.391Z level=DEBUG msg="Tail 200K"
+time=2026-12-15T08:54:01.391Z level=DEBUG msg="Down tail"
+time=2026-12-15T08:54:01.391Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 150000 5e29fbc0d3a9" mode=local
+time=2026-12-15T08:54:01.962Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 150000 5e29fbc0d3a9" mode=local
+time=2026-12-15T08:54:02.391Z level=DEBUG msg="Tail 150K"
+time=2026-12-15T08:54:02.392Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 100000 5e29fbc0d3a9" mode=local
+time=2026-12-15T08:54:03.392Z level=DEBUG msg="Tail 100K"
+time=2026-12-15T08:54:03.393Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 50000 5e29fbc0d3a9" mode=local
+time=2026-12-15T08:54:04.392Z level=DEBUG msg="Tail 50K"
+time=2026-12-15T08:54:04.394Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 40000 5e29fbc0d3a9" mode=local
+time=2026-12-15T08:54:05.393Z level=DEBUG msg="Tail 40K"
+time=2026-12-15T08:54:05.394Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 30000 5e29fbc0d3a9" mode=local
+time=2026-12-15T08:54:06.394Z level=DEBUG msg="Tail 30K"
+time=2026-12-15T08:54:06.395Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 20000 5e29fbc0d3a9" mode=local
+time=2026-12-15T08:54:06.962Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 20000 5e29fbc0d3a9" mode=local
+time=2026-12-15T08:54:07.395Z level=DEBUG msg="Tail 20K"
+time=2026-12-15T08:54:07.396Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 10000 5e29fbc0d3a9" mode=local
+time=2026-12-15T08:54:08.396Z level=DEBUG msg="Tail 10K (default)"
+time=2026-12-15T08:54:08.397Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 5000 5e29fbc0d3a9" mode=local
+time=2026-12-15T08:54:09.397Z level=DEBUG msg="Tail 5K"
+time=2026-12-15T08:54:09.397Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 1000 5e29fbc0d3a9" mode=local
+time=2026-12-15T08:54:10.397Z level=DEBUG msg="Tail 1K"
+time=2026-12-15T08:54:10.398Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 500 5e29fbc0d3a9" mode=local
+time=2026-12-15T08:54:11.397Z level=DEBUG msg="Tail 500"
+time=2026-12-15T08:54:11.398Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 200 5e29fbc0d3a9" mode=local
+time=2026-12-15T08:54:11.961Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 200 5e29fbc0d3a9" mode=local
+time=2026-12-15T08:54:12.398Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 200 5e29fbc0d3a9" mode=local
+time=2026-12-15T08:54:13.399Z level=DEBUG msg="Tail 200"
+time=2026-12-15T08:54:13.399Z level=DEBUG msg="Up tail (return)"
+time=2026-12-15T08:54:13.399Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 500 5e29fbc0d3a9" mode=local
+time=2026-12-15T08:54:14.399Z level=DEBUG msg="Tail 500"
+time=2026-12-15T08:54:14.400Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 1000 5e29fbc0d3a9" mode=local
+time=2026-12-15T08:54:15.400Z level=DEBUG msg="Tail 1K"
+time=2026-12-15T08:54:15.401Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 5000 5e29fbc0d3a9" mode=local
+time=2026-12-15T08:54:16.401Z level=DEBUG msg="Tail 5K"
+time=2026-12-15T08:54:16.401Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 10000 5e29fbc0d3a9" mode=local
+time=2026-12-15T08:54:16.962Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 10000 5e29fbc0d3a9" mode=local
+time=2026-12-15T08:54:17.402Z level=DEBUG msg="Tail 10K"
+time=2026-12-15T08:54:17.402Z level=DEBUG msg="Up logs output on 1"
+time=2026-12-15T08:54:18.403Z level=DEBUG msg="Up logs output on 10 (Shift+Up)"
+time=2026-12-15T08:54:19.404Z level=DEBUG msg="Up logs output on 500 (Alt+Up)"
+time=2026-12-15T08:54:21.405Z level=DEBUG msg="Down logs output on 1"
+time=2026-12-15T08:54:22.406Z level=DEBUG msg="Down logs output on 10 (Shift+Down)"
+time=2026-12-15T08:54:23.407Z level=DEBUG msg="Down logs output on 500 (Alt+Down)"
+time=2026-12-15T08:54:24.407Z level=DEBUG msg="Move log output to top (Ctrl+A/Home)"
+time=2026-12-15T08:54:25.408Z level=DEBUG msg="Move log output to down (Ctrl+E/End)"
+time=2026-12-15T08:54:26.409Z level=DEBUG msg="test log output"
+time=2026-12-15T08:54:34.414Z level=DEBUG msg="test back tab (Shift+Tab)"
+time=2026-12-15T08:54:40.418Z level=DEBUG msg="test mouse"
+time=2026-12-15T08:54:41.961Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 10000 5e29fbc0d3a9" mode=local
+time=2026-12-15T08:54:46.962Z level=INFO msg=exec action="Reading pinguem container logs" command="docker --context '' logs --timestamps --tail 10000 5e29fbc0d3a9" mode=local
+time=2026-12-15T08:54:50.426Z level=DEBUG msg="test clipboard"
 ```
